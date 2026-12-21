@@ -9,6 +9,10 @@
 --     y sin vídeo de presentación todavía)
 --   · OJO: el CV en PDF que llegó a su nombre es de otra persona (otro segundo apellido y otra
 --     profesión). No se ha usado nada de él.
+--   · Búsqueda del 21/12/2026 sin resultados utilizables (fuera de LinkedIn, que no se consulta):
+--     Google con todas las variantes del nombre, Dialnet, BOE y listas oficiales, colegios de
+--     abogados, YouTube, ponencias y congresos, Instagram. Solo salen datos personales o de otras
+--     personas con su nombre; nada profesional con fecha que no esté ya en la ficha.
 -- Template: passport · Brand color: #1E40AF (el del resto de directores ISEIE)
 -- Safe to re-run: cleanup DELETEs make INSERTs idempotent
 --
@@ -89,7 +93,7 @@ INSERT INTO skills (profile_id, name, level, sort_order) VALUES
 
 -- STAGE 6: PORTFOLIO · programa que dirige en ISEIE
 INSERT INTO portfolio_items (profile_id, title, description, type, url, sort_order) VALUES
-  (p, 'Curso de Derecho para no Juristas', 'Programa que dirige en ISEIE Innovation School.', 'OTHER', 'https://iseie.com/cursos/curso-en-derecho-para-no-juristas/', 1);
+  (p, 'Curso de Derecho para no Juristas', 'Programa que dirige en ISEIE Innovation School: nociones esenciales de derecho civil, mercantil, laboral, administrativo y fiscal para personas sin formación jurídica, con lenguaje accesible y casos prácticos (leer contratos, conocer derechos y obligaciones, prevenir conflictos).', 'OTHER', 'https://iseie.com/cursos/curso-en-derecho-para-no-juristas/', 1);
 
 -- STAGE 7: PORTFOLIO · titulaciones y formación (sin fecha en la fuente)
 INSERT INTO portfolio_items (profile_id, title, issuer, issue_date, expiry_date, type, sort_order) VALUES
