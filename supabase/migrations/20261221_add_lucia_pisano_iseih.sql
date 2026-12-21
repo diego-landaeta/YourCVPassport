@@ -1,27 +1,24 @@
 -- ============================================================================
--- SEED: Directora ISEIH · Lucía Pisano Martínez (Psicología · Mindfulness)
+-- SEED: Directora ISEIH · Lucía Pisano Martínez (Psicología)
 -- Date: 2026-12-21 · Issue #27
--- Sources:
---   · https://iseih.com/instructores/lucia-pisano-martinez/ (bio, cargo, universidad y LinkedIn)
---   · LinkedIn https://www.linkedin.com/in/luciapisano (21/12/2026: pide iniciar sesión, no se pudo
---     leer; solo se enlaza)
+-- Fuentes:
+--   · [CV] CV que la propia directora entregó (diciembre de 2026): puestos con años y funciones,
+--     formación académica y complementaria con años, idiomas y herramientas.
+--   · [ISEIH] https://iseih.com/instructores/lucia-pisano-martinez/ (cargo y programa)
+--   · LinkedIn https://www.linkedin.com/in/luciapisano (solo se enlaza)
+-- Del CV NO se pasa: teléfono, correo personal ni el apartado de referencias (nombres, cargos
+-- y correos de terceros; por eso tampoco figura el nombre de la entidad de Dublín, que solo
+-- sale ahí).
 -- Template: passport · Brand color: #6B46C1 (ISEIH, mismo criterio que 20260917_seed_iseih_instructores)
 -- Safe to re-run: cleanup DELETEs make INSERTs idempotent
 --
--- Límites del editor: headline ≤150, summary ≤800, descripciones ≤800. Fechas en
--- día 15, nada de términos de una palabra en position/degree. Lo que no tiene
--- fecha va en el resumen; las titulaciones sin fecha, como CERTIFICATION sin fecha.
+-- Límites: headline ≤150, summary ≤800, meta_title 50-60, meta_description 120-155.
+-- Fechas en día 15. El CV da solo años: lo académico (docencia y estudios) va de septiembre a
+-- junio y el resto de enero a diciembre, por convención. ISEIH: diciembre de 2026, cuando se
+-- publicó su ficha. La formación complementaria lleva los años en el emisor (sin mes en la fuente).
+-- Foto: recorte 600x600 de https://iseih.com/wp-content/uploads/2026/12/lucia-pisano-martinez.jpg
 --
--- Fecha de ISEIH: aproximada (diciembre de 2026, cuando se publicó su ficha en iseih.com).
--- UNIR: «desde 2023» (mes desconocido: septiembre, inicio de curso, día 15).
--- VIU: «curso 2024-2025» (octubre de 2024 a junio de 2025, día 15).
--- Dublín (programa de reinserción laboral): sin fecha, va en el resumen.
--- Foto: recorte cuadrado 600x600 de https://iseih.com/wp-content/uploads/2026/12/lucia-pisano-martinez.jpg,
--- subido a profile-assets/avatars/ el 21/12/2026.
---
--- ⚠️  PREREQUISITO: usuario en Auth; se localiza por email y aborta si no existe:
---       lucia.pisano@iseih.com
---
+-- ⚠️  PREREQUISITO: usuario en Auth (lucia.pisano@iseih.com); aborta si no existe.
 -- Vuelta atrás: UPDATE profiles SET is_active = false WHERE slug = 'lucia-pisano';
 -- ============================================================================
 
@@ -45,11 +42,11 @@ DELETE FROM experiences     WHERE profile_id = p;
 -- STAGE 1: PROFILE
 UPDATE profiles SET
   full_name = 'Lucía Pisano Martínez',
-  headline = 'Psicóloga · Mindfulness y gestión emocional · Docente en UNIR · Directora del Diplomado en Psicología Transpersonal de ISEIH',
-  summary = 'Licenciada en Psicología por la Universidad de Málaga, con un máster en Psicogerontología por la Universidad de Salamanca y otro en Dirección de Recursos Humanos por EFEM Madrid. Su trayectoria combina la psicología, la docencia online y presencial y el acompañamiento emocional, con especial interés en el mindfulness y el desarrollo personal. Desde 2023 es docente en UNIR, donde imparte y coordina asignaturas del Grado en Psicología, y en el curso 2024-2025 impartió Mindfulness y Psicoterapia en un máster de terapias de tercera generación de la VIU. Diseña e imparte programas de mindfulness y gestión emocional para adultos y niños, y trabajó en Dublín en un programa de reinserción laboral. Es especialista en Hipnosis Ericksoniana y experta en Mindfulness y Mindfulness Infantil.',
+  headline = 'Psicóloga y docente universitaria · Mindfulness, psicogerontología y recursos humanos · Directora de un diplomado en ISEIH',
+  summary = 'Psicóloga y docente universitaria con trayectoria en educación online y presencial, especializada en psicología, psicogerontología, recursos humanos y mindfulness. Licenciada en Psicología por la Universidad de Málaga, con el Máster Universitario en Psicogerontología de la Universidad de Salamanca y un máster en Dirección de Recursos Humanos. Desde 2023 imparte, corrige y coordina Historia de la Psicología y Psicología Social en el Grado en Psicología de UNIR, y en 2024-2025 impartió Mindfulness y Psicoterapia en un máster universitario de la VIU. Diseña programas de mindfulness y gestión emocional para adultos y niños, y trabajó en Dublín en un programa de reinserción laboral. Es especialista en Hipnosis Ericksoniana y experta en Mindfulness y Mindfulness Infantil.',
   role = 'professional', plan = 'pro',
   template = 'passport', template_color = '#6B46C1',
-  location = 'España', country_code = 'ES',
+  location = 'Cantabria, España', country_code = 'ES',
   slug = 'lucia-pisano', is_active = true,
   job_seeking_status = 'NOT_LOOKING', is_open_to_messages = false,
   wizard_completed = true, first_login_completed = true, dashboard_tour_completed = true,
@@ -60,42 +57,52 @@ UPDATE profiles SET
 WHERE id = p;
 
 -- STAGE 2: EXPERIENCES
-INSERT INTO experiences (profile_id, company_name, position, start_date, end_date, is_current, description, sort_order) VALUES
-  (p, 'ISEIH - Instituto Superior de Estudios Innovadores Holísticos', 'Directora y tutora · Diplomado en Psicología Transpersonal y Crecimiento Interior', '2026-12-15', NULL, true, 'Dirige y tutoriza el diplomado (en remoto) desde la psicología, el mindfulness y el acompañamiento emocional.', 1),
-  (p, 'UNIR · Universidad Internacional de La Rioja', 'Docente y coordinadora de asignaturas · Grado en Psicología', '2023-09-15', NULL, true, 'Imparte y coordina asignaturas del Grado en Psicología.', 2),
-  (p, 'VIU · Universidad Internacional de Valencia', 'Docente de Mindfulness y Psicoterapia · Máster en terapias psicológicas de tercera generación', '2024-10-15', '2025-06-15', false, 'Asignatura de Mindfulness y Psicoterapia en el curso 2024-2025.', 3);
+INSERT INTO experiences (profile_id, company_name, position, start_date, end_date, is_current, location, description, sort_order) VALUES
+  -- [ISEIH]
+  (p, 'ISEIH - Instituto Superior de Estudios Innovadores Holísticos', 'Directora y tutora · Diplomado en Psicología Transpersonal y Crecimiento Interior', '2026-12-15', NULL, true, 'En remoto', 'Dirige y tutoriza el diplomado desde la psicología, el mindfulness y el acompañamiento emocional.', 1),
+  -- [CV]
+  (p, 'UNIR · Universidad Internacional de La Rioja', 'Docente universitaria online · Grado en Psicología', '2023-09-15', NULL, true, 'En remoto', 'Docente impartidora, correctora y coordinadora de las asignaturas Historia de la Psicología y Psicología Social del Grado en Psicología. Planificación y desarrollo de contenidos con enfoque por competencias, acompañamiento cercano al alumnado para impulsar su participación y autonomía, y coordinación de equipos docentes y seguimiento académico. Encuestas de satisfacción del alumnado: 9/10.', 2),
+  (p, 'VIU · Universidad Internacional de Valencia', 'Docente universitaria online · Máster Universitario en Terapias Psicológicas de Tercera Generación', '2024-09-15', '2025-06-15', false, 'En remoto', 'Docente impartidora y correctora de la asignatura Mindfulness y Psicoterapia. Diseño de actividades y materiales didácticos alineados con competencias, evaluación y feedback individualizado, y fomento de la reflexión crítica y de la integración de la práctica en contextos reales.', 3),
+  (p, 'Asociaciones y proyectos de bienestar emocional', 'Psicóloga · Programas de mindfulness y gestión emocional', '2017-01-15', NULL, true, NULL, 'Colaboraciones puntuales en asociaciones y proyectos de bienestar emocional. Programas presenciales de mindfulness y gestión emocional para adultos y niños, y diseño e impartición de programas online de meditación y movimiento para grupos privados por Zoom.', 4),
+  (p, 'Programa de reinserción laboral para desempleados de larga duración', 'Psicóloga en el área de Recursos Humanos', '2015-01-15', '2017-12-15', false, 'Dublín, Irlanda', 'Atención psicológica individual y grupal, acompañamiento en la búsqueda activa de empleo y en el desarrollo de competencias, y evaluación y orientación profesional.', 5);
 
--- STAGE 3: EDUCATION · sin fechas en la fuente: van en STAGE 7
+-- STAGE 3: EDUCATION [CV]
+INSERT INTO education (profile_id, institution_name, degree, field_of_study, start_date, end_date, sort_order) VALUES
+  (p, 'Universidad de Salamanca', 'Máster Universitario en Psicogerontología', 'Psicogerontología', '2012-09-15', '2013-06-15', 1),
+  (p, 'EFEM Madrid', 'Máster en Dirección de Recursos Humanos', 'Dirección de Recursos Humanos', '2011-09-15', '2012-06-15', 2),
+  (p, 'Universidad de Málaga', 'Licenciatura en Psicología', 'Psicología', '2006-09-15', '2011-06-15', 3);
 
--- STAGE 4: LANGUAGES
+-- STAGE 4: LANGUAGES [CV]
 INSERT INTO languages (profile_id, name, level, is_native, sort_order) VALUES
-  (p, 'Español', 'Native', true, 1);
+  (p, 'Español', 'Native', true, 1),
+  (p, 'Inglés', 'C1', false, 2),
+  (p, 'Italiano', 'C1', false, 3);
 
--- STAGE 5: SKILLS
+-- STAGE 5: SKILLS [CV]
 INSERT INTO skills (profile_id, name, level, sort_order) VALUES
-  (p, 'Mindfulness y gestión emocional', 'EXPERT', 1),
-  (p, 'Mindfulness infantil (Método Eline Snel)', 'ADVANCED', 2),
-  (p, 'Hipnosis ericksoniana', 'ADVANCED', 3),
-  (p, 'Psicogerontología', 'ADVANCED', 4),
-  (p, 'Terapias psicológicas de tercera generación', 'ADVANCED', 5),
-  (p, 'Docencia universitaria online', 'EXPERT', 6),
-  (p, 'Coordinación de asignaturas', 'ADVANCED', 7),
-  (p, 'Acompañamiento emocional', 'ADVANCED', 8),
-  (p, 'Diseño de programas para adultos y niños', 'ADVANCED', 9),
-  (p, 'Dirección de recursos humanos', 'INTERMEDIATE', 10);
+  (p, 'Docencia universitaria online', 'EXPERT', 1),
+  (p, 'Mindfulness y gestión emocional', 'EXPERT', 2),
+  (p, 'Mindfulness infantil (Método Eline Snel)', 'ADVANCED', 3),
+  (p, 'Hipnosis ericksoniana', 'ADVANCED', 4),
+  (p, 'Psicogerontología', 'ADVANCED', 5),
+  (p, 'Terapias psicológicas de tercera generación', 'ADVANCED', 6),
+  (p, 'Diseño de contenidos por competencias', 'EXPERT', 7),
+  (p, 'Coordinación de equipos docentes', 'ADVANCED', 8),
+  (p, 'Evaluación y feedback al alumnado', 'EXPERT', 9),
+  (p, 'Orientación profesional y reinserción laboral', 'ADVANCED', 10),
+  (p, 'Dirección de recursos humanos', 'ADVANCED', 11),
+  (p, 'Moodle, Blackboard y Google Workspace', 'ADVANCED', 12);
 
--- STAGE 6: PORTFOLIO · programa que dirige en ISEIH
+-- STAGE 6: PORTFOLIO · programa que dirige [ISEIH]
 INSERT INTO portfolio_items (profile_id, title, description, type, url, sort_order) VALUES
-  (p, 'Diplomado en Psicología Transpersonal y Crecimiento Interior', 'Programa que dirige en ISEIH.', 'OTHER', 'https://iseih.com/diplomados/diplomado-en-psicologia-transpersonal-y-crecimiento-interior/', 1);
+  (p, 'Diplomado en Psicología Transpersonal y Crecimiento Interior', 'Programa que dirige en ISEIH.', 'OTHER', 'https://iseih.com/diplomados/diplomado-en-psicologia-transpersonal-y-crecimiento-interior/', 1),
+  (p, 'Programas online de meditación y movimiento', 'Programas que diseña e imparte para grupos privados por Zoom.', 'OTHER', NULL, 2);
 
--- STAGE 7: PORTFOLIO · titulaciones y certificaciones (sin fecha en la fuente)
+-- STAGE 7: PORTFOLIO · formación complementaria [CV]
 INSERT INTO portfolio_items (profile_id, title, issuer, issue_date, expiry_date, type, sort_order) VALUES
-  (p, 'Licenciatura en Psicología', 'Universidad de Málaga', NULL, NULL, 'CERTIFICATION', 11),
-  (p, 'Máster en Psicogerontología', 'Universidad de Salamanca', NULL, NULL, 'CERTIFICATION', 12),
-  (p, 'Máster en Dirección de Recursos Humanos', 'EFEM Madrid', NULL, NULL, 'CERTIFICATION', 13),
-  (p, 'Especialista en Hipnosis Ericksoniana', 'Instituto Erickson Reus', NULL, NULL, 'CERTIFICATION', 14),
-  (p, 'Experta en Mindfulness', 'Formación especializada', NULL, NULL, 'CERTIFICATION', 15),
-  (p, 'Experta en Mindfulness Infantil (Método Eline Snel)', 'Formación especializada', NULL, NULL, 'CERTIFICATION', 16);
+  (p, 'Especialista en Hipnosis Ericksoniana', 'Instituto Erickson Reus · 2023-2024', NULL, NULL, 'CERTIFICATION', 11),
+  (p, 'Experta en Mindfulness', 'International Mindfulness and Meditation Alliance · 2022', NULL, NULL, 'CERTIFICATION', 12),
+  (p, 'Experta en Mindfulness Infantil', 'Método Eline Snel · 2018', NULL, NULL, 'CERTIFICATION', 13);
 
 END $$;
 

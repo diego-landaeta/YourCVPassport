@@ -5,6 +5,10 @@
 --   · https://iseie.com/director/susana-caravaca-lopez/ (bio, programa y LinkedIn)
 --   · LinkedIn https://www.linkedin.com/in/susana-caravaca-lpez-4a73a81bb (21/12/2026: pide iniciar
 --     sesión, no se pudo leer; solo se enlaza)
+--   · Ficha de directora en la carpeta de directores de ISEIE (mismo texto que la web; sin fechas
+--     y sin vídeo de presentación todavía)
+--   · OJO: el CV en PDF que llegó a su nombre es de otra persona (otro segundo apellido y otra
+--     profesión). No se ha usado nada de él.
 -- Template: passport · Brand color: #1E40AF (el del resto de directores ISEIE)
 -- Safe to re-run: cleanup DELETEs make INSERTs idempotent
 --
@@ -79,7 +83,9 @@ INSERT INTO skills (profile_id, name, level, sort_order) VALUES
   (p, 'Búsqueda de jurisprudencia (Aranzadi y vLex)', 'ADVANCED', 7),
   (p, 'Divulgación jurídica para no juristas', 'ADVANCED', 8),
   (p, 'Gestión administrativa', 'ADVANCED', 9),
-  (p, 'Atención al cliente', 'ADVANCED', 10);
+  (p, 'Atención al cliente', 'ADVANCED', 10),
+  (p, 'Dirección de empresas', 'INTERMEDIATE', 11),
+  (p, 'Docencia y formación de adultos', 'ADVANCED', 12);
 
 -- STAGE 6: PORTFOLIO · programa que dirige en ISEIE
 INSERT INTO portfolio_items (profile_id, title, description, type, url, sort_order) VALUES

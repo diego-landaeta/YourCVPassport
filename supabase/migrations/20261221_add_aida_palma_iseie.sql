@@ -3,7 +3,11 @@
 -- Date: 2026-12-21 · Issue #27
 -- Sources:
 --   · https://iseie.com/director/aida-maria-palma-lopez/ (bio, cargo y programas)
---   · Sin LinkedIn en su ficha.
+--   · Ficha de directora en la carpeta de directores de ISEIE (mismo texto; dos fichas, Montessori
+--     e Infantil; sin vídeo de presentación todavía)
+--   · Web del CEIP Santísimo Cristo del Risco (Google Sites de educarex.es): página con su nombre
+--     dentro del curso 2024/2025 → maestra en ese colegio público ese curso
+--   · Sin LinkedIn ni web propia enlazados en su ficha.
 -- Template: passport · Brand color: #1E40AF (el del resto de directores ISEIE)
 -- Safe to re-run: cleanup DELETEs make INSERTs idempotent
 --
@@ -13,6 +17,7 @@
 -- La ficha no fecha estudios ni puestos: lo que no tiene fecha va en el resumen
 -- y las titulaciones como CERTIFICATION sin fecha (education exige start_date).
 --
+-- CEIP: curso 2024/2025 (septiembre-junio por convención).
 -- Fecha de ISEIE: aproximada (noviembre de 2026, cuando se publicó su ficha en iseie.com).
 -- Foto: recorte cuadrado 600x600 de https://iseie.com/wp-content/uploads/2026/11/foto-Aida-Palma.png,
 -- subido a profile-assets/avatars/ el 21/12/2026.
@@ -60,7 +65,8 @@ WHERE id = p;
 
 -- STAGE 2: EXPERIENCES
 INSERT INTO experiences (profile_id, company_name, position, start_date, end_date, is_current, description, sort_order) VALUES
-  (p, 'ISEIE Innovation School', 'Directora y tutora · Curso en Educación Montessori y Curso de Educación Infantil', '2026-11-15', NULL, true, 'Dirige y tutoriza los dos cursos (en remoto) desde la educación infantil, la atención temprana y la atención a la diversidad: observación, acompañamiento del desarrollo, autonomía y respeto por los ritmos individuales de cada niño, con los contenidos llevados a situaciones educativas reales.', 1);
+  (p, 'ISEIE Innovation School', 'Directora y tutora · Curso en Educación Montessori y Curso de Educación Infantil', '2026-11-15', NULL, true, 'Dirige y tutoriza los dos cursos (en remoto) desde la educación infantil, la atención temprana y la atención a la diversidad: observación, acompañamiento del desarrollo, autonomía y respeto por los ritmos individuales de cada niño, con los contenidos llevados a situaciones educativas reales.', 1),
+  (p, 'CEIP Santísimo Cristo del Risco', 'Maestra en colegio público de Educación Infantil y Primaria', '2024-09-15', '2025-06-15', false, 'Maestra en uno de los centros públicos de Extremadura en los que ha trabajado, durante el curso 2024/2025.', 2);
 
 -- STAGE 3: EDUCATION · sin fechas en la fuente (ver cabecera): van en STAGE 7
 
@@ -80,7 +86,8 @@ INSERT INTO skills (profile_id, name, level, sort_order) VALUES
   (p, 'Intervención socioeducativa', 'ADVANCED', 8),
   (p, 'Gestión de escuelas infantiles', 'ADVANCED', 9),
   (p, 'Resolución de conflictos en el aula', 'ADVANCED', 10),
-  (p, 'Formación de profesionales de la educación', 'ADVANCED', 11);
+  (p, 'Formación de profesionales de la educación', 'ADVANCED', 11),
+  (p, 'Logopedia escolar y pedagogía terapéutica', 'ADVANCED', 12);
 
 -- STAGE 6: PORTFOLIO · programas que dirige en ISEIE
 INSERT INTO portfolio_items (profile_id, title, description, type, url, sort_order) VALUES
