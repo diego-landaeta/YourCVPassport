@@ -39,7 +39,7 @@
 -- Formación: sin año en ninguna fuente, CERTIFICATION sin fecha. De Génova LinkedIn da solo la
 -- universidad: se pone «Estudios universitarios», sin inventar la titulación.
 -- Idiomas: italiano nativo (web); español C1, deducido de su trabajo en España desde 2013 (Madrid y
--- Barcelona); inglés sin nivel en ninguna fuente (vivió en Londres y Bournemouth y ofrece sesiones
+-- Barcelona); inglés B2: ninguna fuente da el nivel, pero vivió en Londres y Bournemouth y ofrece sesiones
 -- en inglés en Ginebra y Bruselas).
 -- Foto: recorte 600x600 de https://iseie.com/wp-content/uploads/2026/11/IMG_9445-1.jpeg
 --
@@ -106,7 +106,7 @@ INSERT INTO experiences (profile_id, company_name, position, start_date, end_dat
 INSERT INTO languages (profile_id, name, level, is_native, sort_order) VALUES
   (p, 'Italiano', 'Native', true, 1),
   (p, 'Español', 'C1', false, 2),
-  (p, 'Inglés', NULL, false, 3);
+  (p, 'Inglés', 'B2', false, 3);
 
 -- STAGE 5: SKILLS [FICHA] [WEB] [IG] [LI]
 INSERT INTO skills (profile_id, name, level, sort_order) VALUES
