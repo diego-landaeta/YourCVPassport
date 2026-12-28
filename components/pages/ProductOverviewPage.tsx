@@ -56,12 +56,12 @@ const ProductOverviewPage: React.FC = () => {
         ? 'Plataforma Profesional de CV Verificado'
         : 'Professional Verified CV Platform';
     const seoDescription = lang === 'es'
-        ? 'Crea, verifica y comparte tu CV profesional con tecnología blockchain. Plantillas ATS, dominio personalizado, analíticas avanzadas, IA integrada y más con YourCVPassport.'
-        : 'Create, verify and share your professional CV with blockchain technology. ATS templates, custom domain, advanced analytics, integrated AI and more with YourCVPassport.';
+        ? 'Crea, verifica y comparte tu CV profesional con sellos de verificación. Plantillas ATS, dominio personalizado, analíticas avanzadas, IA integrada y más.'
+        : 'Create, verify and share your professional CV with verification stamps. ATS templates, custom domain, advanced analytics, integrated AI and more.';
 
     const seoKeywords = lang === 'es'
-        ? 'producto, plataforma, CV verificado, blockchain, ATS, dominio personalizado, analíticas, IA, YourCVPassport, profesional'
-        : 'product, platform, verified CV, blockchain, ATS, custom domain, analytics, AI, YourCVPassport, professional';
+        ? 'producto, plataforma, CV verificado, sellos de verificación, ATS, dominio personalizado, analíticas, IA, YourCVPassport, profesional'
+        : 'product, platform, verified CV, verification stamps, ATS, custom domain, analytics, AI, YourCVPassport, professional';
 
   return (
     <>

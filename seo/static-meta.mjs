@@ -30,16 +30,16 @@ const PAIRS = [
     es: '/producto/resumen', en: '/product/overview',
     title: { es: 'Plataforma Profesional de CV Verificado - YourCVPassport', en: 'Professional Verified CV Platform - YourCVPassport' },
     description: {
-      es: 'Crea, verifica y comparte tu CV profesional con tecnología blockchain. Plantillas ATS, dominio personalizado, analíticas avanzadas, IA integrada y más con Yo...',
-      en: 'Create, verify and share your professional CV with blockchain technology. ATS templates, custom domain, advanced analytics, integrated AI and more with YourC...',
+      es: 'Crea, verifica y comparte tu CV profesional con sellos de verificación. Plantillas ATS, dominio personalizado, analíticas avanzadas, IA integrada y más.',
+      en: 'Create, verify and share your professional CV with verification stamps. ATS templates, custom domain, advanced analytics, integrated AI and more.',
     },
   },
   {
     es: '/producto/sellos', en: '/product/stamps',
-    title: { es: 'Verificación de Credenciales Blockchain - YourCVPassport', en: 'Blockchain Credential Verification - YourCVPassport' },
+    title: { es: 'Verificación de Credenciales Profesionales - YourCVPassport', en: 'Professional Credential Verification - YourCVPassport' },
     description: {
-      es: 'Verifica tus logros profesionales con tecnología blockchain inmutable. Certificaciones, diplomas, experiencia laboral validados y confiables para reclutadore...',
-      en: 'Verify your professional achievements with immutable blockchain technology. Certifications, diplomas, work experience validated and trusted by recruiters wit...',
+      es: 'Verifica tu experiencia, estudios y certificaciones con sellos visibles en tu perfil. Los reclutadores ven qué está comprobado, no tus documentos.',
+      en: 'Verify your experience, education and certifications with stamps on your profile. Recruiters see what has been checked and your documents stay private.',
     },
   },
   {
@@ -86,8 +86,8 @@ const PAIRS = [
     es: '/nosotros', en: '/about',
     title: { es: 'Sobre nosotros: misión y valores - YourCVPassport', en: 'About us: mission and values - YourCVPassport' },
     description: {
-      es: 'Conoce nuestra misión de democratizar el acceso a oportunidades laborales globales mediante verificación blockchain. Valores de transparencia, innovación y e...',
-      en: 'Learn about our mission to democratize access to global job opportunities through blockchain verification. Values of transparency, innovation, and equity wit...',
+      es: 'Conoce nuestra misión de democratizar el acceso a oportunidades laborales globales con perfiles verificados. Valores de transparencia, innovación y equidad.',
+      en: 'Learn about our mission to democratize access to global job opportunities through verified profiles. Values of transparency, innovation and equity.',
     },
   },
   {

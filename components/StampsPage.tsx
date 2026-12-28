@@ -49,12 +49,12 @@ const StampsPage: React.FC = () => {
     const { lang } = useLanguage();
 
     const seoTitle = lang === 'es'
-        ? 'Verificación de Credenciales Blockchain'
-        : 'Blockchain Credential Verification';
+        ? 'Verificación de Credenciales Profesionales'
+        : 'Professional Credential Verification';
 
     const seoDescription = lang === 'es'
-        ? 'Verifica tus logros profesionales con tecnología blockchain inmutable. Certificaciones, diplomas, experiencia laboral validados y confiables para reclutadores con YourCVPassport.'
-        : 'Verify your professional achievements with immutable blockchain technology. Certifications, diplomas, work experience validated and trusted by recruiters with YourCVPassport.';
+        ? 'Verifica tu experiencia, estudios y certificaciones con sellos visibles en tu perfil. Los reclutadores ven qué está comprobado, no tus documentos.'
+        : 'Verify your experience, education and certifications with stamps on your profile. Recruiters see what has been checked and your documents stay private.';
 
     return (
         <>

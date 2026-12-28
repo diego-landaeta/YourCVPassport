@@ -300,7 +300,7 @@ export const translations = {
             },
             security: {
                 title: 'Enterprise-Grade Security & GDPR',
-                description: 'Your data is yours. We are fully GDPR compliant, employing end-to-end encryption and robust security measures to protect your information. You control what you share, and with whom.'
+                description: 'Your data is yours. We are fully GDPR compliant, with an encrypted connection and robust security measures to protect your information. You control what you share, and with whom.'
             }
         },
         demo: {
@@ -359,7 +359,7 @@ export const translations = {
             title: 'How Our Secure Verification Process Works',
             subtitle: 'Simple, secure, and designed to protect your privacy.',
             steps: [
-                { title: 'Submit Your Information', description: 'Upload your documents through our encrypted portal. Your data is protected with bank-level security.' },
+                { title: 'Submit Your Information', description: 'Upload your documents over an encrypted connection. Our team reviews them and recruiters only see the stamp.' },
                 { title: 'Third-Party Verification', description: 'Our trusted partners securely verify your credentials with the relevant institutions.' },
                 { title: 'Receive Your Stamp', description: 'Once confirmed, the official stamp is added to your profile, making your credentials instantly credible.' }
             ]
@@ -382,7 +382,7 @@ export const translations = {
             subtitle: 'Get your credentials verified today and join the new standard of professional trust.',
             button: 'Get Verified Now'
         },
-        heroImageAlt: 'Blockchain Credential Verification'
+        heroImageAlt: 'Professional Credential Verification'
     },
     atsPage: {
         title: 'ATS Export Compatibility: Get Your CV Past the Robots',
@@ -700,7 +700,7 @@ export const translations = {
             title: "Security Update v2.1.0",
             date: "October 5, 2025",
             window: "Window: 01:00 - 03:30 UTC",
-            description: "Deployment of critical security patches and blockchain verification system update. End-to-end data encryption improvements."
+            description: "Deployment of critical security patches and verification system update."
         },
         incident5: {
             title: "PDF Generation Slowness",
@@ -729,8 +729,8 @@ export const translations = {
             description: "78% of recruiters have detected false information on resumes. Companies spend over $15,000 USD and 42 days on average verifying credentials per hire. Meanwhile, 85% of honest, qualified candidates are automatically rejected by ATS systems unable to distinguish real talent from inflated profiles. The result: companies losing millions on bad hires and talented professionals invisible in a sea of unverifiable information."
         },
         solution: {
-            title: "Instant Blockchain Verification",
-            description: "We transform every credential into a verifiable digital asset through blockchain. Educational institutions, employers, and certifiers directly validate your achievements, creating an immutable and transparent profile. Results: recruiters save 95% of verification time, candidates stand out with instantly provable authentic credentials, and companies reduce hiring costs by 67% while increasing the quality of hired talent."
+            title: "Verification People Can See",
+            description: "Every credential that is checked carries a stamp on your profile. The verification team reviews your documents, recruiters see what has been checked, and your original files are never published."
         },
         visionTitle: "Our Vision for the Future of Work",
         visionDescription: "We envision a future where every professional has a portable, verified digital identity that unlocks opportunities globally, making the hiring process more transparent, efficient, and equitable for everyone.",
@@ -2486,7 +2486,7 @@ export const translations = {
         { question: 'Can I update my CV after creating it?', answer: 'Absolutely. You can edit and update your CV anytime from your dashboard. All updates are automatically saved and reflected in real-time on your public profile if enabled.' },
         { question: 'What is a public profile and how does it work?', answer: 'A public profile is a version of your CV that you can share with recruiters via a unique link. You can toggle it on or off anytime and control exactly what information is visible. It\'s ideal for passive job searching.' },
         { question: 'Can recruiters find me on YourCVPassport?', answer: 'Yes, if you enable your public profile, recruiters can find you through our advanced search feature. They can filter by skills, location, industry, and more. You maintain control over your visibility and can disable your profile anytime.' },
-        { question: 'What advantages does YourCVPassport offer over other CV builders?', answer: 'YourCVPassport stands out by combining professional CV creation with blockchain credential verification, AI optimization, ATS-compatible templates, public profile with custom URL, and analytics tools to track your CV performance.' },
+        { question: 'What advantages does YourCVPassport offer over other CV builders?', answer: 'YourCVPassport stands out by combining professional CV creation with credential verification stamps, AI optimization, ATS-compatible templates, public profile with custom URL, and analytics tools to track your CV performance.' },
     ],
     TESTIMONIALS: [
         { quote: "The verification stamp made a huge difference. I received more callbacks from top-tier companies than ever before. It's a game-changer.", name: 'Anna Kowalsky', role: 'Senior Software Engineer', imageUrl: 'https://picsum.photos/id/1027/100/100' },
@@ -2496,7 +2496,7 @@ export const translations = {
     STAMPS_FAQ_ITEMS: [
         { question: 'How long does verification take?', answer: 'Identity verification is usually instant. Education and work experience can take 2-5 business days depending on the institution.' },
         { question: 'What documents do I need?', answer: 'This varies by stamp. For identity, a government-issued ID is required. For education, you may need a diploma or transcript.' },
-        { question: 'What is blockchain technology and how does it protect my credentials?', answer: 'Blockchain is a distributed ledger technology that creates an immutable and transparent record of your verified credentials. Once your information is verified and recorded on the blockchain, it cannot be altered or forged, ensuring maximum authenticity.' },
+        { question: 'How do verification stamps work?', answer: 'You upload the document that proves your experience or education and our team reviews it. If it is correct, the stamp appears on your public profile. Recruiters see the stamp, not the document.' },
         { question: 'Can I verify professional certifications in addition to academic degrees?', answer: 'Yes, you can verify multiple types of credentials including professional certifications (PMP, AWS, Google, etc.), academic degrees, specialized courses, professional licenses, and work experience. Each type of credential receives its own verification stamp.' },
         { question: 'What happens if my previous employer no longer exists or doesn\'t respond?', answer: 'We understand that some companies may have closed or be difficult to contact. In these cases, we accept alternative documents such as reference letters, pay stubs, employment contracts, or tax statements that demonstrate your employment.' },
         { question: 'Can recruiters see my original documents?', answer: 'No. Recruiters only see the verification stamp on your profile confirming that your credentials have been verified. Your original documents remain private and secure in our encrypted system. Only our authorized verification team has temporary access for the validation process.' },
@@ -2712,7 +2712,7 @@ export const translations = {
     CONTACT_PAGE_FAQ_ITEMS: [
         { question: 'What are your business hours?', answer: 'Our support team is available 24/7 via email. For sales and partnership inquiries, our business hours are Monday to Friday, 9 AM - 6 PM CET.' },
         { question: 'Where is YourCVPassport headquartered?', answer: 'Our headquarters are located in Valencia, Spain, near the Valencia City Hall (Ayuntamiento) in the historic city center. We operate with a fully remote team across the globe.'},
-        { question: 'How can I verify my credentials on the platform?', answer: 'You can verify your educational and professional credentials through our blockchain verification system. Simply upload the necessary documents in the verification section of your profile, and our team will process the verification within 24-48 business hours.' },
+        { question: 'How can I verify my credentials on the platform?', answer: 'You can verify your educational and professional credentials through our verification stamps. Simply upload the necessary documents in the verification section of your profile, and our team will process the verification within 24-48 business hours.' },
         { question: 'Do you offer support in Spanish?', answer: 'Yes, we offer full support in both Spanish and English. Our team is available to assist you in your preferred language via email, live chat, and our multilingual help center.' },
         { question: 'What is the average response time for support inquiries?', answer: 'For general email inquiries, our response time is 4-6 hours during business days. Professional plan customers receive responses in under 2 hours, and Enterprise customers have priority support with guaranteed response time under 1 hour.', answerGratis: 'For general email inquiries, our response time is 4-6 hours during business days.' },
         { question: 'Do you have physical offices where I can visit?', answer: 'Our main headquarters is in Valencia, Spain, but we operate primarily remotely to better serve our global community. For in-person meetings or office visits, please coordinate in advance with our team at support@yourcvpassport.com.' },
@@ -2837,7 +2837,7 @@ export const translations = {
                 { feature: "ATS Optimized", values: ["✓", "-"] },
                 { feature: "Professionally Designed", values: ["✓", "Varies"] },
                 { feature: "Real-Time Visual Editor", values: ["✓", "-"] },
-                { feature: "Blockchain Verification", values: ["✓", "-"] },
+                { feature: "Verification Stamps", values: ["✓", "-"] },
                 { feature: "Multiple Export Formats", values: ["✓", "Limited"] },
                 { feature: "Profile Analytics", values: ["✓", "-"] }
             ]
@@ -3115,7 +3115,7 @@ export const translations = {
     securityCompliancePage: {
         title: "Security and Compliance",
         subtitle: "Your trust is our top priority. We are committed to protecting your data.",
-        heroBadges: ["GDPR Compliant", "SOC 2 Certified", "End-to-End Encryption"],
+        heroBadges: ["GDPR Compliant", "SOC 2 Certified", "Encrypted Connection"],
         commitment: {
             security: {
                 title: "Our Commitment to Security",
