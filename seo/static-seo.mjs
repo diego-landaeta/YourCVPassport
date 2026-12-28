@@ -13,6 +13,8 @@
  * Un test (tests/qa/seo-estatico.spec.ts) comprueba los rangos de longitud de todas las entradas.
  */
 
+import { TODO_GRATIS } from './static-meta.mjs';
+
 /** @type {Record<string, { title?: string, description?: string, h1?: string }>} */
 export const STATIC_SEO = {
   "/producto/ats": {
@@ -57,12 +59,12 @@ export const STATIC_SEO = {
   },
   "/nosotros": {
     title: "Sobre Nosotros: Nuestra Misión y Valores - YourCVPassport",
-    description: "Conoce nuestra misión de democratizar el acceso a oportunidades laborales globales con verificación blockchain, y nuestros valores de transparencia.",
+    description: "Conoce nuestra misión de democratizar el acceso a oportunidades laborales globales con perfiles verificados, y nuestros valores de transparencia.",
     h1: "Sobre Nosotros: Nuestra Misión y Valores",
   },
   "/about": {
     title: "About YourCVPassport: Mission and Values - YourCVPassport",
-    description: "Learn about our mission to democratize access to global job opportunities through blockchain verification, and our values of transparency and innovation.",
+    description: "Learn about our mission to democratize access to global job opportunities through verified profiles, and our values of transparency and innovation.",
     h1: "About YourCVPassport: Mission and Values",
   },
   "/nosotros/prensa": {
@@ -127,22 +129,22 @@ export const STATIC_SEO = {
   },
   "/empresas/integraciones": {
     title: "Integraciones con los Principales ATS - YourCVPassport",
-    description: "Conecta tu CV profesional con los sistemas ATS más usados: Greenhouse, Lever, Workday y Taleo, con exportación directa y compatibilidad garantizada.",
+    description: "Exporta tu CV profesional en PDF, preparado para los sistemas ATS más usados: Greenhouse, Lever, Workday y Taleo. Plantillas pensadas para su lectura.",
     h1: "Integraciones con los Principales ATS",
   },
   "/companies/integrations": {
     title: "Integrations with Leading ATS Systems - YourCVPassport",
-    description: "Connect your professional CV with the most used ATS systems: Greenhouse, Lever, Workday and Taleo, with direct export and guaranteed compatibility.",
+    description: "Export your professional CV as a PDF, prepared for the most used ATS systems: Greenhouse, Lever, Workday and Taleo. Templates designed for easy parsing.",
     h1: "Integrations with Leading ATS Systems",
   },
   "/empresas/seguridad": {
     title: "Seguridad y Cumplimiento de tus Datos - YourCVPassport",
-    description: "Seguridad máxima para tus datos profesionales: cifrado de extremo a extremo, cumplimiento del RGPD, copias automáticas y auditorías periódicas.",
+    description: "Cómo protegemos tus datos profesionales: conexión cifrada, control de acceso y cumplimiento del RGPD. Tú decides qué compartes de tu perfil y con quién.",
     h1: "Seguridad y Cumplimiento de tus Datos",
   },
   "/companies/security": {
     title: "Security and Compliance for Your Data - YourCVPassport",
-    description: "Maximum security for your professional data: end-to-end encryption, GDPR compliance, automatic backups and regular security audits.",
+    description: "How we protect your professional data: encrypted connection, access control and GDPR compliance. You decide what you share from your profile and with whom.",
     h1: "Security and Compliance for Your Data",
   },
   "/recursos/exito": {
@@ -229,14 +231,44 @@ export const STATIC_SEO = {
     description: "Inicia sesión en YourCVPassport para gestionar tu CV profesional, postularte a ofertas de empleo y seguir el estado de tus candidaturas.",
   },
   "/signup": {
-    description: "Crea gratis tu cuenta de YourCVPassport y empieza a construir tu CV profesional verificado, con plantillas, IA y sellos de verificación.",
+    description: "Crea gratis tu cuenta de YourCVPassport y empieza a construir tu CV profesional verificado, con plantillas y sellos de verificación.",
   },
 };
+
+/**
+ * Mientras todo es gratis (#24, TODO_GRATIS en seo/static-meta.mjs) las páginas de precios y
+ * planes enseñan el aviso «Es gratis» (components/shared/TodoGratisAviso.tsx): su copia
+ * estática lleva ese texto y los enlaces principales no hablan de precios.
+ */
+if (TODO_GRATIS) {
+  Object.assign(STATIC_SEO, {
+    "/precios": {
+      title: "Crea tu CV profesional gratis y sin tarjeta - YourCVPassport",
+      description: "Crear tu perfil en YourCVPassport es gratis: usa todas las plantillas, exporta tu CV y verifícalo sin pagar nada y sin tarjeta de crédito.",
+      h1: "YourCVPassport es gratis",
+    },
+    "/pricing": {
+      title: "Create Your Professional CV for Free - YourCVPassport",
+      description: "Building your profile on YourCVPassport is free: use every template, export your CV and verify it without paying anything and with no card needed.",
+      h1: "YourCVPassport is free",
+    },
+    "/empresas/planes": {
+      title: "Publicar ofertas de empleo es gratis - YourCVPassport",
+      description: "Registrar tu empresa y publicar ofertas de empleo en YourCVPassport no cuesta nada. Verificamos cada empresa antes de que publique su primera oferta.",
+      h1: "Publicar ofertas es gratis",
+    },
+    "/companies/plans": {
+      title: "Posting Job Openings Is Free for Companies - YourCVPassport",
+      description: "Registering your company and posting job openings on YourCVPassport costs nothing. We verify every company before it can publish its first job.",
+      h1: "Posting jobs is free",
+    },
+  });
+}
 
 /** Enlaces principales que llevan todas las páginas estáticas (sin la propia ruta). */
 export const MAIN_LINKS = {
   es: [
-    ['/precios', 'Precios y planes'],
+    ['/precios', TODO_GRATIS ? 'YourCVPassport es gratis' : 'Precios y planes'],
     ['/producto/resumen', 'Qué ofrece YourCVPassport'],
     ['/profesionales/como-funciona', 'Cómo funciona'],
     ['/profesionales/plantillas', 'Plantillas de CV'],
@@ -246,7 +278,7 @@ export const MAIN_LINKS = {
     ['/nosotros/contacto', 'Contacto'],
   ],
   en: [
-    ['/pricing', 'Pricing and plans'],
+    ['/pricing', TODO_GRATIS ? 'YourCVPassport is free' : 'Pricing and plans'],
     ['/product/overview', 'What YourCVPassport offers'],
     ['/professionals/how', 'How it works'],
     ['/professionals/templates', 'CV templates'],

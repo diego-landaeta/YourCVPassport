@@ -4,6 +4,7 @@ import { useIntersectionObserver } from '../../hooks/useIntersectionObserver';
 import { useTranslations } from '../../hooks/useTranslations';
 import PageSEO from '../shared/PageSEO';
 import { useLanguage } from '../../contexts/LanguageContext';
+import { TODO_GRATIS } from '../../lib/plans';
 
 
 const AnimatedWrapper: React.FC<{children: React.ReactNode, threshold?: number, delay?: string}> = ({ children, threshold = 0.1, delay = 'duration-700' }) => {
@@ -55,12 +56,12 @@ const ProductOverviewPage: React.FC = () => {
         ? 'Plataforma Profesional de CV Verificado'
         : 'Professional Verified CV Platform';
     const seoDescription = lang === 'es'
-        ? 'Crea, verifica y comparte tu CV profesional con tecnología blockchain. Plantillas ATS, dominio personalizado, analíticas avanzadas, IA integrada y más con YourCVPassport.'
-        : 'Create, verify and share your professional CV with blockchain technology. ATS templates, custom domain, advanced analytics, integrated AI and more with YourCVPassport.';
+        ? 'Crea, verifica y comparte tu CV profesional con sellos de verificación. Plantillas ATS, dominio personalizado, analíticas avanzadas, IA integrada y más.'
+        : 'Create, verify and share your professional CV with verification stamps. ATS templates, custom domain, advanced analytics, integrated AI and more.';
 
     const seoKeywords = lang === 'es'
-        ? 'producto, plataforma, CV verificado, blockchain, ATS, dominio personalizado, analíticas, IA, YourCVPassport, profesional'
-        : 'product, platform, verified CV, blockchain, ATS, custom domain, analytics, AI, YourCVPassport, professional';
+        ? 'producto, plataforma, CV verificado, sellos de verificación, ATS, dominio personalizado, analíticas, IA, YourCVPassport, profesional'
+        : 'product, platform, verified CV, verification stamps, ATS, custom domain, analytics, AI, YourCVPassport, professional';
 
   return (
     <>
@@ -180,7 +181,8 @@ const ProductOverviewPage: React.FC = () => {
         </AnimatedWrapper>
       </section>
 
-      {/* Comparison Table */}
+      {/* Comparison Table (planes y precios: fuera mientras todo es gratis, #24) */}
+      {!TODO_GRATIS && (
       <section className="py-20 px-4 bg-white dark:bg-dark-bg-primary">
         <AnimatedWrapper>
             <div className="max-w-7xl mx-auto">
@@ -234,6 +236,7 @@ const ProductOverviewPage: React.FC = () => {
             </div>
         </AnimatedWrapper>
       </section>
+      )}
 
       {/* Final CTA */}
       <section className="bg-cv-blue">

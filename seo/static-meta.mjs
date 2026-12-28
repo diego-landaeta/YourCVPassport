@@ -16,31 +16,38 @@
  * redirecciones) más /empleos-/jobs y /comunidad-/feed.
  */
 
+/**
+ * «Todo gratis hasta nuevo aviso» (#24): el mismo interruptor que lib/plans.ts. Aquí se lee de
+ * process.env, así que el build tiene que correr con VITE_TODO_GRATIS en el entorno (no basta
+ * con ponerlo en un .env: eso solo lo lee Vite).
+ */
+export const TODO_GRATIS = process.env.VITE_TODO_GRATIS !== 'false';
+
 /** @typedef {{ es: string, en: string }} Bilingual */
 /** @type {ReadonlyArray<{ es: string, en: string, title: Bilingual, description: Bilingual }>} */
-export const STATIC_META_PAIRS = [
+const PAIRS = [
   {
     es: '/producto/resumen', en: '/product/overview',
     title: { es: 'Plataforma Profesional de CV Verificado - YourCVPassport', en: 'Professional Verified CV Platform - YourCVPassport' },
     description: {
-      es: 'Crea, verifica y comparte tu CV profesional con tecnología blockchain. Plantillas ATS, dominio personalizado, analíticas avanzadas, IA integrada y más con Yo...',
-      en: 'Create, verify and share your professional CV with blockchain technology. ATS templates, custom domain, advanced analytics, integrated AI and more with YourC...',
+      es: 'Crea, verifica y comparte tu CV profesional con sellos de verificación. Plantillas ATS, dominio personalizado, analíticas avanzadas, IA integrada y más.',
+      en: 'Create, verify and share your professional CV with verification stamps. ATS templates, custom domain, advanced analytics, integrated AI and more.',
     },
   },
   {
     es: '/producto/sellos', en: '/product/stamps',
-    title: { es: 'Verificación de Credenciales Blockchain - YourCVPassport', en: 'Blockchain Credential Verification - YourCVPassport' },
+    title: { es: 'Verificación de Credenciales Profesionales - YourCVPassport', en: 'Professional Credential Verification - YourCVPassport' },
     description: {
-      es: 'Verifica tus logros profesionales con tecnología blockchain inmutable. Certificaciones, diplomas, experiencia laboral validados y confiables para reclutadore...',
-      en: 'Verify your professional achievements with immutable blockchain technology. Certifications, diplomas, work experience validated and trusted by recruiters wit...',
+      es: 'Verifica tu experiencia, estudios y certificaciones con sellos visibles en tu perfil. Los reclutadores ven qué está comprobado, no tus documentos.',
+      en: 'Verify your experience, education and certifications with stamps on your profile. Recruiters see what has been checked and your documents stay private.',
     },
   },
   {
     es: '/producto/ats', en: '/product/ats',
     title: { es: 'Plantillas Optimizadas para ATS - YourCVPassport', en: 'ATS-Optimized Templates - YourCVPassport' },
     description: {
-      es: 'Exporta tu CV optimizado para sistemas ATS como Greenhouse, Lever y Workday. Formato PDF compatible, parsing 99% exitoso, plantillas profesionales con YourCV...',
-      en: 'Export your optimized CV for ATS systems like Greenhouse, Lever and Workday. Compatible PDF format, 99% successful parsing, professional templates with YourC...',
+      es: 'Exporta tu CV optimizado para sistemas ATS como Greenhouse, Lever y Workday, con formato PDF compatible y plantillas profesionales de YourCVPassport.',
+      en: 'Export your CV optimized for ATS systems like Greenhouse, Lever and Workday, with a compatible PDF format and professional templates from YourCVPassport.',
     },
   },
   {
@@ -79,8 +86,8 @@ export const STATIC_META_PAIRS = [
     es: '/nosotros', en: '/about',
     title: { es: 'Sobre nosotros: misión y valores - YourCVPassport', en: 'About us: mission and values - YourCVPassport' },
     description: {
-      es: 'Conoce nuestra misión de democratizar el acceso a oportunidades laborales globales mediante verificación blockchain. Valores de transparencia, innovación y e...',
-      en: 'Learn about our mission to democratize access to global job opportunities through blockchain verification. Values of transparency, innovation, and equity wit...',
+      es: 'Conoce nuestra misión de democratizar el acceso a oportunidades laborales globales con perfiles verificados. Valores de transparencia, innovación y equidad.',
+      en: 'Learn about our mission to democratize access to global job opportunities through verified profiles. Values of transparency, innovation and equity.',
     },
   },
   {
@@ -143,16 +150,16 @@ export const STATIC_META_PAIRS = [
     es: '/empresas/integraciones', en: '/companies/integrations',
     title: { es: 'Integraciones ATS - YourCVPassport', en: 'ATS Integrations - YourCVPassport' },
     description: {
-      es: 'Conecta tu CV profesional con los principales sistemas ATS: Greenhouse, Lever, Workday, Taleo. Exportación directa y compatibilidad garantizada con YourCVPas...',
-      en: 'Connect your professional CV with leading ATS systems: Greenhouse, Lever, Workday, Taleo. Direct export and guaranteed compatibility with YourCVPassport.',
+      es: 'Exporta tu CV profesional en PDF, preparado para los sistemas ATS más usados: Greenhouse, Lever, Workday y Taleo. Plantillas pensadas para su lectura.',
+      en: 'Export your professional CV as a PDF, prepared for the most used ATS systems: Greenhouse, Lever, Workday and Taleo. Templates designed for easy parsing.',
     },
   },
   {
     es: '/empresas/seguridad', en: '/companies/security',
     title: { es: 'Seguridad y Cumplimiento - YourCVPassport', en: 'Security and Compliance - YourCVPassport' },
     description: {
-      es: 'Máxima seguridad para tus datos profesionales. Encriptación end-to-end, certificación SOC 2, cumplimiento GDPR, backups automáticos y auditorías de seguridad...',
-      en: 'Maximum security for your professional data. End-to-end encryption, SOC 2 certification, GDPR compliance, automatic backups and security audits with YourCVPa...',
+      es: 'Cómo protegemos tus datos profesionales: conexión cifrada, control de acceso y cumplimiento del RGPD. Tú decides qué compartes de tu perfil y con quién.',
+      en: 'How we protect your professional data: encrypted connection, access control and GDPR compliance. You decide what you share from your profile and with whom.',
     },
   },
   {
@@ -236,6 +243,33 @@ export const STATIC_META_PAIRS = [
     },
   },
 ];
+
+/**
+ * Mientras todo es gratis, /precios y /empresas/planes pintan el aviso «Es gratis»
+ * (components/shared/TodoGratisAviso.tsx) en vez de planes y precios.
+ * @type {Record<string, { title: Bilingual, description: Bilingual }>}
+ */
+const AVISO_GRATIS = {
+  '/precios': {
+    title: { es: 'YourCVPassport es gratis - YourCVPassport', en: 'YourCVPassport is free - YourCVPassport' },
+    description: {
+      es: 'Crear tu perfil en YourCVPassport es gratis: usa todas las plantillas, exporta tu CV y verifícalo sin pagar nada y sin tarjeta de crédito.',
+      en: 'Building your profile on YourCVPassport is free: use every template, export your CV and verify it without paying anything and with no card needed.',
+    },
+  },
+  '/empresas/planes': {
+    title: { es: 'Publicar ofertas es gratis - YourCVPassport', en: 'Posting jobs is free - YourCVPassport' },
+    description: {
+      es: 'Registrar tu empresa y publicar ofertas de empleo en YourCVPassport no cuesta nada. Verificamos cada empresa antes de que publique su primera oferta.',
+      en: 'Registering your company and posting job openings on YourCVPassport costs nothing. We verify every company before it can publish its first job.',
+    },
+  },
+};
+
+/** @type {ReadonlyArray<{ es: string, en: string, title: Bilingual, description: Bilingual }>} */
+export const STATIC_META_PAIRS = TODO_GRATIS
+  ? PAIRS.map((pair) => (AVISO_GRATIS[pair.es] ? { ...pair, ...AVISO_GRATIS[pair.es] } : pair))
+  : PAIRS;
 
 /**
  * Raíces de sección que muestran la misma página que otra ruta (issue #11, YCV-004):

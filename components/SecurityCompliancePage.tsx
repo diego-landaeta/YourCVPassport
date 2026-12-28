@@ -44,8 +44,8 @@ const SecurityCompliancePage: React.FC = () => {
         ? 'Seguridad y Cumplimiento'
         : 'Security and Compliance';
     const seoDescription = lang === 'es'
-        ? 'Máxima seguridad para tus datos profesionales. Encriptación end-to-end, certificación SOC 2, cumplimiento GDPR, backups automáticos y auditorías de seguridad con YourCVPassport.'
-        : 'Maximum security for your professional data. End-to-end encryption, SOC 2 certification, GDPR compliance, automatic backups and security audits with YourCVPassport.';
+        ? 'Cómo protegemos tus datos profesionales: conexión cifrada, control de acceso y cumplimiento del RGPD. Tú decides qué compartes de tu perfil y con quién.'
+        : 'How we protect your professional data: encrypted connection, access control and GDPR compliance. You decide what you share from your profile and with whom.';
 
     return (
         <>
@@ -129,7 +129,7 @@ const SecurityCompliancePage: React.FC = () => {
                     <h2 className="text-center text-2xl md:text-3xl font-bold text-cv-dark-gray dark:text-dark-text-primary mb-8">
                         {pageData.certifications.title}
                     </h2>
-                    <div className="grid grid-cols-2 md:grid-cols-4 gap-8 items-center">
+                    <div className="flex flex-wrap justify-center gap-x-16 gap-y-8">
                         {pageData.certifications.items.map((item: string) => (
                             <div key={item} className="text-center font-semibold text-gray-600 dark:text-dark-text-secondary">{item}</div>
                         ))}
