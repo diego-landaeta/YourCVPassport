@@ -129,7 +129,7 @@ const SecurityCompliancePage: React.FC = () => {
                     <h2 className="text-center text-2xl md:text-3xl font-bold text-cv-dark-gray dark:text-dark-text-primary mb-8">
                         {pageData.certifications.title}
                     </h2>
-                    <div className="grid grid-cols-2 md:grid-cols-4 gap-8 items-center">
+                    <div className="flex flex-wrap justify-center gap-x-16 gap-y-8">
                         {pageData.certifications.items.map((item: string) => (
                             <div key={item} className="text-center font-semibold text-gray-600 dark:text-dark-text-secondary">{item}</div>
                         ))}

@@ -3148,7 +3148,7 @@ export const translations = {
         heroImageAlt: "Seguridad y cumplimiento",
         inlineCta: {
             title: "Protege tu información profesional",
-            description: "Únete a miles de profesionales que confían en nuestra plataforma certificada para gestionar su información de manera segura.",
+            description: "Crea tu perfil y decide qué información compartes y con quién.",
             button: "Crear perfil seguro"
         }
     },

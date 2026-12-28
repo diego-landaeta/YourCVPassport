@@ -3159,7 +3159,7 @@ export const translations = {
         heroImageAlt: "Security and Compliance",
         inlineCta: {
             title: "Protect your professional information",
-            description: "Join thousands of professionals who trust our certified platform to manage their information securely.",
+            description: "Create your profile and decide what information you share and with whom.",
             button: "Create secure profile"
         }
     },
