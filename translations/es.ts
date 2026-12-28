@@ -110,7 +110,7 @@ export const translations = {
         help: { title: 'Centro de ayuda | YourCVPassport', description: 'Bienvenido a nuestro centro de soporte. Encuentra guías, tutoriales y respuestas a todas tus preguntas sobre YourCVPassport.' },
         companyPlans: { title: 'Planes para empresas | YourCVPassport', description: 'Planes de reclutamiento para empresas con créditos de contacto, mensajería masiva, soporte dedicado e integración ATS.' },
         integrations: { title: 'Integraciones ATS | YourCVPassport', description: 'Integra sin problemas YourCVPassport con Greenhouse, Lever, Workable y más. API REST para integraciones personalizadas.' },
-        security: { title: 'Seguridad y cumplimiento | YourCVPassport', description: 'Seguridad de nivel empresarial y cumplimiento total con el RGPD. Certificado SOC 2, ISO 27001. Tus datos están seguros con nosotros.' },
+        security: { title: 'Seguridad y cumplimiento | YourCVPassport', description: 'Seguridad de nivel empresarial y cumplimiento total con el RGPD. Conexión cifrada y control de acceso a tus datos.' },
         blog: { title: 'Blog y guías de carrera | YourCVPassport', description: 'Consejos de expertos sobre redacción de CV, preparación de entrevistas, crecimiento profesional y estrategias de búsqueda de empleo.' },
         library: { title: 'Biblioteca de plantillas | YourCVPassport', description: 'Descarga más de 50 plantillas profesionales gratuitas: CVs, cartas de presentación, correos de seguimiento y mensajes de LinkedIn.' },
         success: { title: 'Casos de éxito | YourCVPassport', description: 'Lee inspiradores casos de éxito de profesionales que consiguieron sus trabajos soñados usando YourCVPassport.' },
@@ -373,7 +373,7 @@ export const translations = {
             },
             security: {
                 title: 'Seguridad de nivel empresarial y RGPD',
-                description: 'Tus datos son tuyos. Cumplimos plenamente con el RGPD, empleando cifrado de extremo a extremo y robustas medidas de seguridad para proteger tu información. Tú controlas lo que compartes y con quién.'
+                description: 'Tus datos son tuyos. Cumplimos plenamente con el RGPD, con conexión cifrada y robustas medidas de seguridad para proteger tu información. Tú controlas lo que compartes y con quién.'
             }
         },
         demo: {
@@ -432,7 +432,7 @@ export const translations = {
             title: 'Cómo funciona nuestro proceso de verificación seguro',
             subtitle: 'Simple, seguro y diseñado para proteger tu privacidad.',
             steps: [
-                { title: 'Envía tu información', description: 'Sube tus documentos a través de nuestro portal cifrado. Tus datos están protegidos con seguridad de nivel bancario.' },
+                { title: 'Envía tu información', description: 'Sube tus documentos a través de una conexión cifrada. Nuestro equipo los revisa y los reclutadores solo ven el sello.' },
                 { title: 'Verificación por terceros', description: 'Nuestros socios de confianza verifican de forma segura tus credenciales con las instituciones pertinentes.' },
                 { title: 'Recibe tu sello', description: 'Una vez confirmado, el sello oficial se añade a tu perfil, haciendo que tus credenciales sean instantáneamente creíbles.' }
             ]
@@ -455,7 +455,7 @@ export const translations = {
             subtitle: 'Verifica tus credenciales hoy y únete al nuevo estándar de confianza profesional.',
             button: 'Verifícame ahora'
         },
-        heroImageAlt: 'Verificación de Credenciales Blockchain'
+        heroImageAlt: 'Verificación de Credenciales Profesionales'
     },
     atsPage: {
         title: 'Compatibilidad de exportación ATS: haz que tu CV supere a los robots',
@@ -773,7 +773,7 @@ export const translations = {
             title: "Actualización de seguridad v2.1.0",
             date: "5 de octubre de 2025",
             window: "Ventana: 01:00 - 03:30 UTC",
-            description: "Despliegue de parches de seguridad críticos y actualización del sistema de verificación blockchain. Mejoras en la encriptación de datos end-to-end."
+            description: "Despliegue de parches de seguridad críticos y actualización del sistema de verificación."
         },
         incident5: {
             title: "Lentitud en generación de PDFs",
@@ -802,8 +802,8 @@ export const translations = {
             description: "El 78% de los reclutadores han detectado información falsa en CVs. Las empresas gastan más de $15,000 USD y 42 días promedio verificando credenciales por cada contratación. Mientras tanto, el 85% de candidatos honestos y cualificados son descartados automáticamente por sistemas ATS que no pueden distinguir talento real de perfiles inflados. El resultado: empresas perdiendo millones en malas contrataciones y profesionales talentosos invisibles en un mar de información no verificable."
         },
         solution: {
-            title: "Verificación Blockchain Instantánea",
-            description: "Transformamos cada credencial en un activo digital verificable mediante blockchain. Instituciones educativas, empleadores y certificadores validan directamente tus logros, creando un perfil inmutable y transparente. Resultado: reclutadores ahorran 95% del tiempo en verificaciones, candidatos destacan con credenciales auténticas comprobables en segundos, y las empresas reducen costos de contratación en un 67% mientras incrementan la calidad del talento contratado."
+            title: "Verificación visible en tu perfil",
+            description: "Cada credencial que se comprueba lleva un sello en tu perfil. El equipo de verificación revisa tus documentos, los reclutadores ven qué está comprobado y tus archivos originales no se publican."
         },
         visionTitle: "Nuestra visión para el futuro del trabajo",
         visionDescription: "Visualizamos un futuro donde cada profesional tenga una identidad digital portátil y verificada que desbloquee oportunidades a nivel mundial, haciendo que el proceso de contratación sea más transparente, eficiente y equitativo para todos.",
@@ -2474,7 +2474,7 @@ export const translations = {
         { question: '¿Puedo actualizar mi CV después de haberlo creado?', answer: 'Por supuesto. Puedes editar y actualizar tu CV en cualquier momento desde tu panel de control. Todas las actualizaciones se guardan automáticamente y se reflejan en tiempo real en tu perfil público si está activado.' },
         { question: '¿Qué es un perfil público y cómo funciona?', answer: 'Un perfil público es una versión de tu CV que puedes compartir con reclutadores mediante un enlace único. Puedes activarlo o desactivarlo cuando quieras y controlar exactamente qué información es visible. Es ideal para búsqueda pasiva de empleo.' },
         { question: '¿Los reclutadores pueden encontrarme en YourCVPassport?', answer: 'Sí, si activas tu perfil público, los reclutadores pueden encontrarte mediante nuestra función de búsqueda avanzada. Pueden filtrar por habilidades, ubicación, industria y más. Tú mantienes el control sobre tu visibilidad y puedes desactivar tu perfil en cualquier momento.' },
-        { question: '¿Qué ventajas ofrece YourCVPassport frente a otros creadores de CV?', answer: 'YourCVPassport se diferencia por combinar creación de CV profesional con verificación de credenciales mediante tecnología blockchain, optimización con IA, plantillas compatibles con ATS, perfil público con URL personalizada, y herramientas de análisis para rastrear el rendimiento de tu CV.' },
+        { question: '¿Qué ventajas ofrece YourCVPassport frente a otros creadores de CV?', answer: 'YourCVPassport se diferencia por combinar creación de CV profesional con verificación de credenciales mediante sellos, optimización con IA, plantillas compatibles con ATS, perfil público con URL personalizada, y herramientas de análisis para rastrear el rendimiento de tu CV.' },
     ],
     TESTIMONIALS: [
         { quote: "El sello de verificación marcó una gran diferencia. Recibí más llamadas de empresas de primer nivel que nunca. Es un antes y un después.", name: 'Anna Kowalsky', role: 'Ingeniera de Software Senior', imageUrl: 'https://picsum.photos/id/1027/100/100' },
@@ -2484,7 +2484,7 @@ export const translations = {
     STAMPS_FAQ_ITEMS: [
         { question: '¿Cuánto tarda la verificación?', answer: 'La verificación de identidad suele ser instantánea. La de educación y experiencia laboral puede tardar de 2 a 5 días hábiles dependiendo de la institución.' },
         { question: '¿Qué documentos necesito?', answer: 'Varía según el sello. Para la identidad, se requiere un documento de identidad emitido por el gobierno. Para la educación, es posible que necesites un diploma o expediente académico.' },
-        { question: '¿Qué es la tecnología blockchain y cómo protege mis credenciales?', answer: 'Blockchain es una tecnología de registro distribuido que crea un registro inmutable y transparente de tus credenciales verificadas. Una vez que tu información es verificada y registrada en la blockchain, no puede ser alterada ni falsificada, garantizando la máxima autenticidad.' },
+        { question: '¿Cómo funcionan los sellos de verificación?', answer: 'Subes el documento que acredita tu experiencia o tus estudios y nuestro equipo lo revisa. Si es correcto, el sello aparece en tu perfil público. Los reclutadores ven el sello, no el documento.' },
         { question: '¿Puedo verificar certificaciones profesionales además de títulos académicos?', answer: 'Sí, puedes verificar múltiples tipos de credenciales incluyendo certificaciones profesionales (PMP, AWS, Google, etc.), títulos académicos, cursos especializados, licencias profesionales y experiencia laboral. Cada tipo de credencial recibe su propio sello de verificación.' },
         { question: '¿Qué sucede si mi empleador anterior ya no existe o no responde?', answer: 'Entendemos que algunas empresas pueden haber cerrado o ser difíciles de contactar. En estos casos, aceptamos documentos alternativos como cartas de referencia, recibos de nómina, contratos laborales o declaraciones de impuestos que demuestren tu empleo.' },
         { question: '¿Los reclutadores pueden ver mis documentos originales?', answer: 'No. Los reclutadores solo ven el sello de verificación en tu perfil que confirma que tus credenciales han sido verificadas. Tus documentos originales permanecen privados y seguros en nuestro sistema encriptado. Solo nuestro equipo de verificación autorizado tiene acceso temporal para el proceso de validación.' },
@@ -2527,9 +2527,9 @@ export const translations = {
         { name: 'Kenji Tanaka', role: 'Investigador de IA', location: 'Tokio, Japón', skills: ['PyTorch', 'NLP', 'Visión por Computadora'], verified: true, imageUrl: 'https://picsum.photos/id/1014/100/100' },
     ],
     ATS_INTEGRATIONS: [
-        { name: 'Greenhouse', logo: 'G', description: 'Sincroniza automáticamente los perfiles de los candidatos de YourCVPassport directamente en tu pipeline de Greenhouse.' },
-        { name: 'Lever', logo: 'L', description: 'Optimiza tu flujo de trabajo añadiendo candidatos verificados a tu pool de talentos de Lever con un solo clic.' },
-        { name: 'Workable', logo: 'W', description: 'Empuja a los candidatos y sus credenciales verificadas a Workable para seguirlos a través de tus etapas de contratación.' }
+        { name: 'Greenhouse', logo: 'G', description: 'Descarga el CV del candidato en PDF y añádelo a tu proceso en Greenhouse.' },
+        { name: 'Lever', logo: 'L', description: 'Añade candidatos con sellos de verificación a tu proceso en Lever con su CV en PDF.' },
+        { name: 'Workable', logo: 'W', description: 'Sube el CV en PDF a Workable y sigue al candidato en tus etapas de contratación.' }
     ],
     BLOG_CATEGORIES: ['Todo', 'CV y currículum', 'Consejos de entrevista', 'Crecimiento profesional', 'Para reclutadores'],
     BLOG_POSTS: [
@@ -2701,7 +2701,7 @@ export const translations = {
     CONTACT_PAGE_FAQ_ITEMS: [
         { question: '¿Cuál es su horario de atención?', answer: 'Nuestro equipo de soporte está disponible 24/7 por correo electrónico. Para consultas de ventas y asociaciones, nuestro horario es de lunes a viernes, de 9 AM a 6 PM CET.' },
         { question: '¿Dónde está la sede de YourCVPassport?', answer: 'Nuestra sede se encuentra en Valencia, España, cerca del Ayuntamiento de Valencia en el centro histórico de la ciudad. Operamos con un equipo totalmente remoto en todo el mundo.'},
-        { question: '¿Cómo puedo verificar mis credenciales en la plataforma?', answer: 'Puedes verificar tus credenciales educativas y profesionales a través de nuestro sistema blockchain. Simplemente sube los documentos necesarios en la sección de verificación de tu perfil, y nuestro equipo procesará la verificación en 24-48 horas laborables.' },
+        { question: '¿Cómo puedo verificar mis credenciales en la plataforma?', answer: 'Puedes verificar tus credenciales educativas y profesionales con nuestro sistema de sellos. Simplemente sube los documentos necesarios en la sección de verificación de tu perfil, y nuestro equipo procesará la verificación en 24-48 horas laborables.' },
         { question: '¿Ofrecen soporte en español?', answer: 'Sí, ofrecemos soporte completo en español e inglés. Nuestro equipo está disponible para ayudarte en tu idioma preferido a través de correo electrónico, chat en vivo y nuestro centro de ayuda multilingüe.' },
         { question: '¿Cuál es el tiempo de respuesta promedio del equipo de soporte?', answer: 'Para consultas generales por correo electrónico, nuestro tiempo de respuesta es de 4-6 horas durante días laborables. Los clientes del plan Profesional reciben respuesta en menos de 2 horas, y los clientes Corporativos tienen soporte prioritario con respuesta garantizada en menos de 1 hora.', answerGratis: 'Para consultas generales por correo electrónico, nuestro tiempo de respuesta es de 4-6 horas durante días laborables.' },
         { question: '¿Tienen oficinas físicas donde pueda visitarlos?', answer: 'Nuestra sede principal está en Valencia, España, pero operamos principalmente de forma remota para servir mejor a nuestra comunidad global. Para reuniones presenciales o visitas a la oficina, por favor coordina previamente con nuestro equipo a través de support@yourcvpassport.com.' },
@@ -2826,7 +2826,7 @@ export const translations = {
                 { feature: "Optimizado para ATS", values: ["✓", "-"] },
                 { feature: "Diseñado profesionalmente", values: ["✓", "Varía"] },
                 { feature: "Editor visual en tiempo real", values: ["✓", "-"] },
-                { feature: "Verificación Blockchain", values: ["✓", "-"] },
+                { feature: "Sellos de verificación", values: ["✓", "-"] },
                 { feature: "Múltiples formatos de exportación", values: ["✓", "Limitado"] },
                 { feature: "Analíticas de perfil", values: ["✓", "-"] }
             ]
@@ -3068,7 +3068,7 @@ export const translations = {
         learnMore: "Saber más",
         showcase: {
             title: "Integraciones destacadas",
-            subtitle: "Integraciones con un solo clic con los principales sistemas de seguimiento de candidatos de la industria."
+            subtitle: "Usa los perfiles de YourCVPassport con los principales sistemas de seguimiento de candidatos."
         },
         setup: {
             title: "Configuración fácil",
@@ -3104,14 +3104,14 @@ export const translations = {
     securityCompliancePage: {
         title: "Seguridad y cumplimiento",
         subtitle: "Tu confianza es nuestra máxima prioridad. Estamos comprometidos a proteger tus datos.",
-        heroBadges: ["Cumple con RGPD", "Certificado SOC 2", "Cifrado de extremo a extremo"],
+        heroBadges: ["Cumple con RGPD", "Conexión cifrada", "Tú decides qué compartes"],
         commitment: {
             security: {
                 title: "Nuestro compromiso con la seguridad",
                 description: "Empleamos las mejores prácticas de la industria para mantener tus datos seguros.",
                 features: [
                     { title: "Cifrado", description: "Los datos se cifran en reposo y en tránsito." },
-                    { title: "Auditorías regulares", description: "Nos sometemos a auditorías de seguridad regulares de terceros." }
+                    { title: "Control de acceso", description: "Cada usuario solo accede a los datos que le corresponden." }
                 ]
             },
             privacy: {
@@ -3124,8 +3124,8 @@ export const translations = {
             }
         },
         certifications: {
-            title: "Certificaciones y Cumplimiento",
-            items: ["SOC 2 Tipo II", "ISO 27001", "RGPD", "CCPA"]
+            title: "Cumplimiento",
+            items: ["RGPD", "CCPA"]
         },
         dataFlow: {
             title: "Flujo de datos",
@@ -3148,7 +3148,7 @@ export const translations = {
         heroImageAlt: "Seguridad y cumplimiento",
         inlineCta: {
             title: "Protege tu información profesional",
-            description: "Únete a miles de profesionales que confían en nuestra plataforma certificada para gestionar su información de manera segura.",
+            description: "Crea tu perfil y decide qué información compartes y con quién.",
             button: "Crear perfil seguro"
         }
     },

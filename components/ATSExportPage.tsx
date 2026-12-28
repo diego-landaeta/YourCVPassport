@@ -46,8 +46,8 @@ const ATSExportPage: React.FC = () => {
         ? 'Plantillas Optimizadas para ATS'
         : 'ATS-Optimized Templates';
     const seoDescription = lang === 'es'
-        ? 'Exporta tu CV optimizado para sistemas ATS como Greenhouse, Lever y Workday. Formato PDF compatible, parsing 99% exitoso, plantillas profesionales con YourCVPassport.'
-        : 'Export your optimized CV for ATS systems like Greenhouse, Lever and Workday. Compatible PDF format, 99% successful parsing, professional templates with YourCVPassport.';
+        ? 'Exporta tu CV optimizado para sistemas ATS como Greenhouse, Lever y Workday, con formato PDF compatible y plantillas profesionales de YourCVPassport.'
+        : 'Export your CV optimized for ATS systems like Greenhouse, Lever and Workday, with a compatible PDF format and professional templates from YourCVPassport.';
 
     return (
         <>

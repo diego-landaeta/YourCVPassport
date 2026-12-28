@@ -48,8 +48,8 @@ const MissionAndValuesPage: React.FC = () => {
         : 'About us: mission and values';
 
     const seoDescription = lang === 'es'
-        ? 'Conoce nuestra misión de democratizar el acceso a oportunidades laborales globales mediante verificación blockchain. Valores de transparencia, innovación y equidad con YourCVPassport.'
-        : 'Learn about our mission to democratize access to global job opportunities through blockchain verification. Values of transparency, innovation, and equity with YourCVPassport.';
+        ? 'Conoce nuestra misión de democratizar el acceso a oportunidades laborales globales con perfiles verificados. Valores de transparencia, innovación y equidad.'
+        : 'Learn about our mission to democratize access to global job opportunities through verified profiles. Values of transparency, innovation and equity.';
 
     return (
         <>
