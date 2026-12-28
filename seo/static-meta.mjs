@@ -46,8 +46,8 @@ const PAIRS = [
     es: '/producto/ats', en: '/product/ats',
     title: { es: 'Plantillas Optimizadas para ATS - YourCVPassport', en: 'ATS-Optimized Templates - YourCVPassport' },
     description: {
-      es: 'Exporta tu CV optimizado para sistemas ATS como Greenhouse, Lever y Workday. Formato PDF compatible, parsing 99% exitoso, plantillas profesionales con YourCV...',
-      en: 'Export your optimized CV for ATS systems like Greenhouse, Lever and Workday. Compatible PDF format, 99% successful parsing, professional templates with YourC...',
+      es: 'Exporta tu CV optimizado para sistemas ATS como Greenhouse, Lever y Workday, con formato PDF compatible y plantillas profesionales de YourCVPassport.',
+      en: 'Export your CV optimized for ATS systems like Greenhouse, Lever and Workday, with a compatible PDF format and professional templates from YourCVPassport.',
     },
   },
   {
@@ -150,16 +150,16 @@ const PAIRS = [
     es: '/empresas/integraciones', en: '/companies/integrations',
     title: { es: 'Integraciones ATS - YourCVPassport', en: 'ATS Integrations - YourCVPassport' },
     description: {
-      es: 'Conecta tu CV profesional con los principales sistemas ATS: Greenhouse, Lever, Workday, Taleo. Exportación directa y compatibilidad garantizada con YourCVPas...',
-      en: 'Connect your professional CV with leading ATS systems: Greenhouse, Lever, Workday, Taleo. Direct export and guaranteed compatibility with YourCVPassport.',
+      es: 'Exporta tu CV profesional en PDF, preparado para los sistemas ATS más usados: Greenhouse, Lever, Workday y Taleo. Plantillas pensadas para su lectura.',
+      en: 'Export your professional CV as a PDF, prepared for the most used ATS systems: Greenhouse, Lever, Workday and Taleo. Templates designed for easy parsing.',
     },
   },
   {
     es: '/empresas/seguridad', en: '/companies/security',
     title: { es: 'Seguridad y Cumplimiento - YourCVPassport', en: 'Security and Compliance - YourCVPassport' },
     description: {
-      es: 'Máxima seguridad para tus datos profesionales. Encriptación end-to-end, certificación SOC 2, cumplimiento GDPR, backups automáticos y auditorías de seguridad...',
-      en: 'Maximum security for your professional data. End-to-end encryption, SOC 2 certification, GDPR compliance, automatic backups and security audits with YourCVPa...',
+      es: 'Cómo protegemos tus datos profesionales: conexión cifrada, control de acceso y cumplimiento del RGPD. Tú decides qué compartes de tu perfil y con quién.',
+      en: 'How we protect your professional data: encrypted connection, access control and GDPR compliance. You decide what you share from your profile and with whom.',
     },
   },
   {

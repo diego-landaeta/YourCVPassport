@@ -110,7 +110,7 @@ export const translations = {
         help: { title: 'Centro de ayuda | YourCVPassport', description: 'Bienvenido a nuestro centro de soporte. Encuentra guías, tutoriales y respuestas a todas tus preguntas sobre YourCVPassport.' },
         companyPlans: { title: 'Planes para empresas | YourCVPassport', description: 'Planes de reclutamiento para empresas con créditos de contacto, mensajería masiva, soporte dedicado e integración ATS.' },
         integrations: { title: 'Integraciones ATS | YourCVPassport', description: 'Integra sin problemas YourCVPassport con Greenhouse, Lever, Workable y más. API REST para integraciones personalizadas.' },
-        security: { title: 'Seguridad y cumplimiento | YourCVPassport', description: 'Seguridad de nivel empresarial y cumplimiento total con el RGPD. Certificado SOC 2, ISO 27001. Tus datos están seguros con nosotros.' },
+        security: { title: 'Seguridad y cumplimiento | YourCVPassport', description: 'Seguridad de nivel empresarial y cumplimiento total con el RGPD. Conexión cifrada y control de acceso a tus datos.' },
         blog: { title: 'Blog y guías de carrera | YourCVPassport', description: 'Consejos de expertos sobre redacción de CV, preparación de entrevistas, crecimiento profesional y estrategias de búsqueda de empleo.' },
         library: { title: 'Biblioteca de plantillas | YourCVPassport', description: 'Descarga más de 50 plantillas profesionales gratuitas: CVs, cartas de presentación, correos de seguimiento y mensajes de LinkedIn.' },
         success: { title: 'Casos de éxito | YourCVPassport', description: 'Lee inspiradores casos de éxito de profesionales que consiguieron sus trabajos soñados usando YourCVPassport.' },
@@ -2527,9 +2527,9 @@ export const translations = {
         { name: 'Kenji Tanaka', role: 'Investigador de IA', location: 'Tokio, Japón', skills: ['PyTorch', 'NLP', 'Visión por Computadora'], verified: true, imageUrl: 'https://picsum.photos/id/1014/100/100' },
     ],
     ATS_INTEGRATIONS: [
-        { name: 'Greenhouse', logo: 'G', description: 'Sincroniza automáticamente los perfiles de los candidatos de YourCVPassport directamente en tu pipeline de Greenhouse.' },
-        { name: 'Lever', logo: 'L', description: 'Optimiza tu flujo de trabajo añadiendo candidatos verificados a tu pool de talentos de Lever con un solo clic.' },
-        { name: 'Workable', logo: 'W', description: 'Empuja a los candidatos y sus credenciales verificadas a Workable para seguirlos a través de tus etapas de contratación.' }
+        { name: 'Greenhouse', logo: 'G', description: 'Descarga el CV del candidato en PDF y añádelo a tu proceso en Greenhouse.' },
+        { name: 'Lever', logo: 'L', description: 'Añade candidatos con sellos de verificación a tu proceso en Lever con su CV en PDF.' },
+        { name: 'Workable', logo: 'W', description: 'Sube el CV en PDF a Workable y sigue al candidato en tus etapas de contratación.' }
     ],
     BLOG_CATEGORIES: ['Todo', 'CV y currículum', 'Consejos de entrevista', 'Crecimiento profesional', 'Para reclutadores'],
     BLOG_POSTS: [
@@ -3068,7 +3068,7 @@ export const translations = {
         learnMore: "Saber más",
         showcase: {
             title: "Integraciones destacadas",
-            subtitle: "Integraciones con un solo clic con los principales sistemas de seguimiento de candidatos de la industria."
+            subtitle: "Usa los perfiles de YourCVPassport con los principales sistemas de seguimiento de candidatos."
         },
         setup: {
             title: "Configuración fácil",
@@ -3104,14 +3104,14 @@ export const translations = {
     securityCompliancePage: {
         title: "Seguridad y cumplimiento",
         subtitle: "Tu confianza es nuestra máxima prioridad. Estamos comprometidos a proteger tus datos.",
-        heroBadges: ["Cumple con RGPD", "Certificado SOC 2", "Conexión cifrada"],
+        heroBadges: ["Cumple con RGPD", "Conexión cifrada", "Tú decides qué compartes"],
         commitment: {
             security: {
                 title: "Nuestro compromiso con la seguridad",
                 description: "Empleamos las mejores prácticas de la industria para mantener tus datos seguros.",
                 features: [
                     { title: "Cifrado", description: "Los datos se cifran en reposo y en tránsito." },
-                    { title: "Auditorías regulares", description: "Nos sometemos a auditorías de seguridad regulares de terceros." }
+                    { title: "Control de acceso", description: "Cada usuario solo accede a los datos que le corresponden." }
                 ]
             },
             privacy: {
@@ -3124,8 +3124,8 @@ export const translations = {
             }
         },
         certifications: {
-            title: "Certificaciones y Cumplimiento",
-            items: ["SOC 2 Tipo II", "ISO 27001", "RGPD", "CCPA"]
+            title: "Cumplimiento",
+            items: ["RGPD", "CCPA"]
         },
         dataFlow: {
             title: "Flujo de datos",

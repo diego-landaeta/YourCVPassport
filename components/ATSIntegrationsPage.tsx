@@ -49,8 +49,8 @@ const ATSIntegrationsPage: React.FC = () => {
         ? 'Integraciones ATS'
         : 'ATS Integrations';
     const seoDescription = lang === 'es'
-        ? 'Conecta tu CV profesional con los principales sistemas ATS: Greenhouse, Lever, Workday, Taleo. Exportación directa y compatibilidad garantizada con YourCVPassport.'
-        : 'Connect your professional CV with leading ATS systems: Greenhouse, Lever, Workday, Taleo. Direct export and guaranteed compatibility with YourCVPassport.';
+        ? 'Exporta tu CV profesional en PDF, preparado para los sistemas ATS más usados: Greenhouse, Lever, Workday y Taleo. Plantillas pensadas para su lectura.'
+        : 'Export your professional CV as a PDF, prepared for the most used ATS systems: Greenhouse, Lever, Workday and Taleo. Templates designed for easy parsing.';
 
     return (
         <>

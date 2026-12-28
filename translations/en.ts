@@ -37,7 +37,7 @@ export const translations = {
         help: { title: 'Help Center | YourCVPassport', description: 'Welcome to our support hub. Find guides, tutorials, and answers to all your questions about YourCVPassport.' },
         companyPlans: { title: 'Enterprise Plans | YourCVPassport', description: 'Enterprise recruitment plans with contact credits, bulk messaging, dedicated support, and ATS integration.' },
         integrations: { title: 'ATS Integrations | YourCVPassport', description: 'Seamlessly integrate YourCVPassport with Greenhouse, Lever, Workable & more. REST API for custom integrations.' },
-        security: { title: 'Security & Compliance | YourCVPassport', description: 'Enterprise-grade security & full GDPR compliance. SOC 2, ISO 27001 certified. Your data is safe with us.' },
+        security: { title: 'Security & Compliance | YourCVPassport', description: 'Enterprise-grade security & full GDPR compliance. Encrypted connection and access control for your data.' },
         blog: { title: 'Career Blog & Guides | YourCVPassport', description: 'Expert advice on CV writing, interview preparation, career growth, and job search strategies.' },
         library: { title: 'Template Library | YourCVPassport', description: 'Download 50+ free professional templates: CVs, cover letters, follow-up emails, and LinkedIn messages.' },
         success: { title: 'Success Stories | YourCVPassport', description: 'Read inspiring success stories from professionals who landed their dream jobs using YourCVPassport.' },
@@ -2539,9 +2539,9 @@ export const translations = {
         { name: 'Kenji Tanaka', role: 'AI Researcher', location: 'Tokyo, Japan', skills: ['PyTorch', 'NLP', 'Computer Vision'], verified: true, imageUrl: 'https://picsum.photos/id/1014/100/100' },
     ],
     ATS_INTEGRATIONS: [
-        { name: 'Greenhouse', logo: 'G', description: 'Automatically sync candidate profiles from YourCVPassport directly into your Greenhouse pipeline.' },
-        { name: 'Lever', logo: 'L', description: 'Streamline your workflow by adding verified candidates to your Lever talent pool with one click.' },
-        { name: 'Workable', logo: 'W', description: 'Push candidates and their verified credentials into Workable to track them through your hiring stages.' }
+        { name: 'Greenhouse', logo: 'G', description: 'Download the candidate CV as a PDF and add it to your process in Greenhouse.' },
+        { name: 'Lever', logo: 'L', description: 'Add candidates with verification stamps to your process in Lever with their PDF CV.' },
+        { name: 'Workable', logo: 'W', description: 'Upload the PDF CV to Workable and follow the candidate through your hiring stages.' }
     ],
     BLOG_CATEGORIES: ['All', 'CV & Resume', 'Interview Tips', 'Career Growth', 'For Recruiters'],
     BLOG_POSTS: [
@@ -3079,7 +3079,7 @@ export const translations = {
         learnMore: "Learn More",
         showcase: {
             title: "Featured Integrations",
-            subtitle: "One-click integrations with the industry's leading Applicant Tracking Systems."
+            subtitle: "Use YourCVPassport profiles with the industry's leading Applicant Tracking Systems."
         },
         setup: {
             title: "Easy Setup",
@@ -3115,14 +3115,14 @@ export const translations = {
     securityCompliancePage: {
         title: "Security and Compliance",
         subtitle: "Your trust is our top priority. We are committed to protecting your data.",
-        heroBadges: ["GDPR Compliant", "SOC 2 Certified", "Encrypted Connection"],
+        heroBadges: ["GDPR Compliant", "Encrypted Connection", "You Decide What to Share"],
         commitment: {
             security: {
                 title: "Our Commitment to Security",
                 description: "We employ industry best practices to keep your data safe and secure.",
                 features: [
                     { title: "Encryption", description: "Data is encrypted at rest and in transit." },
-                    { title: "Regular Audits", description: "We undergo regular third-party security audits." }
+                    { title: "Access Control", description: "Each user can only access the data meant for them." }
                 ]
             },
             privacy: {
@@ -3135,8 +3135,8 @@ export const translations = {
             }
         },
         certifications: {
-            title: "Certifications & Compliance",
-            items: ["SOC 2 Type II", "ISO 27001", "GDPR", "CCPA"]
+            title: "Compliance",
+            items: ["GDPR", "CCPA"]
         },
         dataFlow: {
             title: "Data Flow",

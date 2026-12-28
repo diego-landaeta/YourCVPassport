@@ -129,22 +129,22 @@ export const STATIC_SEO = {
   },
   "/empresas/integraciones": {
     title: "Integraciones con los Principales ATS - YourCVPassport",
-    description: "Conecta tu CV profesional con los sistemas ATS más usados: Greenhouse, Lever, Workday y Taleo, con exportación directa y compatibilidad garantizada.",
+    description: "Exporta tu CV profesional en PDF, preparado para los sistemas ATS más usados: Greenhouse, Lever, Workday y Taleo. Plantillas pensadas para su lectura.",
     h1: "Integraciones con los Principales ATS",
   },
   "/companies/integrations": {
     title: "Integrations with Leading ATS Systems - YourCVPassport",
-    description: "Connect your professional CV with the most used ATS systems: Greenhouse, Lever, Workday and Taleo, with direct export and guaranteed compatibility.",
+    description: "Export your professional CV as a PDF, prepared for the most used ATS systems: Greenhouse, Lever, Workday and Taleo. Templates designed for easy parsing.",
     h1: "Integrations with Leading ATS Systems",
   },
   "/empresas/seguridad": {
     title: "Seguridad y Cumplimiento de tus Datos - YourCVPassport",
-    description: "Seguridad máxima para tus datos profesionales: conexión cifrada, control de acceso, cumplimiento del RGPD, copias automáticas y auditorías periódicas.",
+    description: "Cómo protegemos tus datos profesionales: conexión cifrada, control de acceso y cumplimiento del RGPD. Tú decides qué compartes de tu perfil y con quién.",
     h1: "Seguridad y Cumplimiento de tus Datos",
   },
   "/companies/security": {
     title: "Security and Compliance for Your Data - YourCVPassport",
-    description: "Maximum security for your professional data: encrypted connection, access control, GDPR compliance, automatic backups and regular security audits.",
+    description: "How we protect your professional data: encrypted connection, access control and GDPR compliance. You decide what you share from your profile and with whom.",
     h1: "Security and Compliance for Your Data",
   },
   "/recursos/exito": {
