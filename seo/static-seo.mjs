@@ -148,9 +148,9 @@ export const STATIC_SEO = {
     h1: "Security and Compliance for Your Data",
   },
   "/recursos/exito": {
-    title: "Casos de Éxito de Quienes Usan la Plataforma - YourCVPassport",
+    title: "Casos de Éxito de Quienes Usan la Web - YourCVPassport",
     description: "Experiencias de quienes usan YourCVPassport para crear su CV, completar su perfil profesional y buscar trabajo. Crea tu perfil gratis.",
-    h1: "Casos de Éxito de Quienes Usan la Plataforma",
+    h1: "Casos de Éxito de Quienes Usan la Web",
   },
   "/resources/success-stories": {
     title: "Success Stories from People Who Use It - YourCVPassport",
@@ -169,12 +169,12 @@ export const STATIC_SEO = {
   },
   "/terminos": {
     title: "Términos y Condiciones de Uso del Servicio - YourCVPassport",
-    description: "Condiciones que regulan el uso de YourCVPassport: cuentas, contenido de los perfiles, inscripción en ofertas, responsabilidades y cómo contactar con nosotros.",
+    description: "Condiciones que regulan el uso de YourCVPassport: cuentas, contenido de los perfiles, ofertas de empleo, responsabilidades y cómo contactar con nosotros.",
     h1: "Términos y Condiciones de Uso del Servicio",
   },
   "/terms": {
     title: "Terms and Conditions for Using the Service - YourCVPassport",
-    description: "The terms that govern the use of YourCVPassport: accounts, profile content, applying to offers, responsibilities and how to contact us with any question.",
+    description: "The terms that govern the use of YourCVPassport: accounts, profile content, job offers, responsibilities and how to contact us with any question.",
     h1: "Terms and Conditions for Using the Service",
   },
   "/privacidad": {
