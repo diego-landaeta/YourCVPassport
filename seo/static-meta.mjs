@@ -174,8 +174,8 @@ const PAIRS = [
     es: '/recursos/exito', en: '/resources/success-stories',
     title: { es: 'Casos de Éxito - YourCVPassport', en: 'Success Stories - YourCVPassport' },
     description: {
-      es: 'Lee historias reales de profesionales que consiguieron trabajo usando nuestras plantillas de CV. Transformaciones verificadas y resultados comprobados con Yo...',
-      en: 'Read real stories of professionals who got jobs using our CV templates. Verified transformations and proven results with YourCVPassport.',
+      es: 'Experiencias de quienes usan YourCVPassport para crear su CV, completar su perfil profesional y buscar trabajo. Crea tu perfil gratis.',
+      en: 'Experiences from people who use YourCVPassport to build their CV, complete their professional profile and look for work. Create yours for free.',
     },
   },
   {

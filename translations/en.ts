@@ -22,7 +22,7 @@ export const translations = {
         home: { title: 'YourCVPassport - Verified Professional CV | Stand Out & Get Hired', description: 'Build a verified professional CV passport that recruiters trust. AI-powered optimization, ATS compatibility, global visibility. Join 10,000+ professionals. Free start!' },
         productOverview: { title: 'Product Overview | YourCVPassport', description: 'Discover all YourCVPassport features: verified profiles, ATS export, custom domains, analytics & AI tools. Create your professional CV passport today.' },
         stamps: { title: 'Verified Stamps | YourCVPassport', description: 'Earn verification stamps for your CV: identity, education, work experience & skills validation. Stand out with trusted credentials.' },
-        ats: { title: 'ATS Export Compatibility | YourCVPassport', description: 'Export your CV in ATS-friendly PDF and DOCX formats. Optimized for 98% of Fortune 500 screening systems.' },
+        ats: { title: 'ATS Export Compatibility | YourCVPassport', description: 'Export your CV to PDF or DOCX as a single column of text, a format designed to be read by the applicant tracking systems (ATS) companies use.' },
         domain: { title: 'Custom Domain & URL | YourCVPassport', description: 'Get your custom CV URL like yourcvpassport.com/cv/yourname. Professional branding, easy sharing, memorable links.' },
         analytics: { title: 'Profile Analytics | YourCVPassport', description: 'Advanced analytics for your CV: track profile views, visitor locations, traffic sources, and engagement metrics.' },
         ai: { title: 'AI Assistant for CV & Cover Letters | YourCVPassport', description: 'Leverage the power of AI to enhance your profile summary, write compelling cover letters, and suggest impactful keywords.' },
@@ -69,7 +69,7 @@ export const translations = {
         subtitle: 'From AI assistance to global recognition, we provide the tools you need to succeed.',
         items: [
             { icon: '<svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" /></svg>', title: 'Identity Verification', description: 'Build immediate trust with employers through verified identity, education, and work history stamps.' },
-            { icon: '<svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-8l-4-4m0 0L8 8m4-4v12" /></svg>', title: 'ATS Export Compatibility', description: 'Export your profile to PDF or DOCX formats optimized to pass through any Applicant Tracking System.' },
+            { icon: '<svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-8l-4-4m0 0L8 8m4-4v12" /></svg>', title: 'ATS Export Compatibility', description: 'Export your profile to PDF or DOCX, in formats designed to be read by applicant tracking systems (ATS).' },
             { icon: '<svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z" /></svg>', title: 'AI-Powered Profile Enhancement', description: 'Use our AI assistant to refine your bio, highlight key skills, and craft compelling cover letters.' },
             { icon: '<svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11 3.055A9.001 9.001 0 1020.945 13H11V3.055z" /><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20.488 9H15V3.512A9.025 9.025 0 0120.488 9z" /></svg>', title: 'Professional Profile Analytics', description: 'See who is viewing your profile, from where, and which skills are getting the most attention.' },
             { icon: '<svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2h1a2 2 0 002-2v-1a2 2 0 012-2h1.945M7.884 5.337l.623.623M16.116 5.337l-.623.623M12 3v1m0 16v1m-6.663-1.477l.623-.623M18.116 15.89l-.623-.623" /></svg>', title: 'International Visibility', description: 'Our universal verification standards make your profile globally recognized and trusted.' },
@@ -280,7 +280,7 @@ export const translations = {
             },
             ats: {
                 title: 'ATS Export Compatibility',
-                subFeatures: ['PDF & DOCX Formats', 'Optimized for 98% of Systems', 'Professional Layouts'],
+                subFeatures: ['PDF & DOCX Formats', 'Single Column of Text', 'Professional Layouts'],
                 description: 'Export your verified profile into ATS-friendly formats. Ensure your application gets seen by human eyes, bypassing automated screening filters with professionally designed, compatible templates.'
             },
             domain: {
@@ -386,7 +386,7 @@ export const translations = {
     },
     atsPage: {
         title: 'ATS Export Compatibility: Get Your CV Past the Robots',
-        subtitle: 'Ensure your application is seen by human eyes. Export your verified profile in ATS-friendly PDF and DOCX formats, optimized for 98% of screening systems.',
+        subtitle: 'Export your profile to PDF or DOCX in a format designed to be read by applicant tracking systems (ATS) before your CV reaches a person.',
         heroImageAlt: 'ATS-Optimized Templates',
         cta: {
             export: 'Export Your ATS-Ready CV'
@@ -399,7 +399,7 @@ export const translations = {
         how: {
             title: 'How Our Export Feature Works',
             steps: [
-                { title: 'Clean Data Structure', description: 'We extract your verified profile data into a clean, single-column text format that any ATS can parse flawlessly.' },
+                { title: 'Clean Data Structure', description: 'We extract your verified profile data into a clean, single-column text format designed to be read by applicant tracking systems (ATS).' },
                 { title: 'Keyword Optimization', description: 'Our system ensures your key skills and experiences are formatted as machine-readable text, not images or complex objects.' },
                 { title: 'Standardized Formatting', description: 'We apply professional, universally accepted formatting for headings, dates, and sections to ensure maximum compatibility.' }
             ]
@@ -458,7 +458,7 @@ export const translations = {
         },
         statistics: {
             title: 'Why ATS Optimization Matters',
-            subtitle: 'Get past the robots and into human hands. Our ATS-optimized format dramatically increases your chances.',
+            subtitle: 'Export your CV in a format designed so applicant tracking systems (ATS) can read it.',
             stat1: {
                 value: '75%',
                 description: 'of resumes never reach human eyes due to ATS rejection'
@@ -817,19 +817,11 @@ export const translations = {
     successStoriesPage: {
         seo: {
             title: 'Success Stories',
-            description: 'Read real stories of professionals who got jobs using our CV templates. Verified transformations and proven results with YourCVPassport.',
+            description: 'Experiences from people who use YourCVPassport to build their CV, complete their professional profile and look for work. Create yours for free.',
         },
         whatUsersSay: 'What our users say',
-        title: 'Success Stories: Real Results from Professionals Like You',
-        subtitle: 'Discover how verified profiles, AI tools, and a professional online presence have transformed careers and accelerated success.',
-        stats: {
-            hires: '5,000+ Hires',
-            hiresLabel: 'from our platform',
-            promotion: '3x Increased',
-            promotionLabel: 'in promotion rate',
-            timeSaved: '50% Time Saved',
-            timeSavedLabel: 'in hiring time for recruiters'
-        },
+        title: 'Success Stories',
+        subtitle: 'Experiences from people who use YourCVPassport to build their CV and look for work.',
         filters: {
             industry: 'Filter by Industry',
             goal: 'Filter by Goal'
@@ -2629,10 +2621,6 @@ export const translations = {
     ] as Template[],
     STORY_INDUSTRIES: ['All', 'Technology', 'Marketing', 'Healthcare', 'Finance'],
     STORY_GOALS: ['All', 'Career Change', 'First Job', 'Promotion', 'Freelance'],
-    SUCCESS_STORIES: [
-        { id: 1, name: 'María Rodriguez', imageUrl: 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=400&h=400&fit=crop', role: 'Software Engineer → Product Manager', industry: 'Technology', goal: 'Career Change', headline: 'From Coder to Leader: How a Verified Profile Opened the Door to Management', fullStory: 'María was a skilled developer but struggled to be seen for management roles. By verifying her project management certifications and using the AI assistant to reframe her experience, she landed her dream job as a Product Manager at a leading tech firm.', featured: true, videoUrl: '#', beforeImageUrl: 'https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=800&h=600&fit=crop', afterImageUrl: 'https://images.unsplash.com/photo-1600880292203-757bb62b4baf?w=800&h=600&fit=crop'},
-        { id: 2, name: 'David Chen', imageUrl: 'https://picsum.photos/id/1005/200/200', role: 'Freelance Graphic Designer', industry: 'Creative', goal: 'Freelance', headline: 'Doubled My Client Base in Three Months', fullStory: 'David used his verified portfolio on YourCVPassport with a custom domain to build trust with international clients. The professional presentation and verified skills helped him stand out on freelance platforms.', videoUrl: '#'},
-    ],
     SYSTEM_STATUS_ITEMS: [
         { name: 'Main Website & API', status: 'Operational' },
         { name: 'Profile Editor', status: 'Operational' },

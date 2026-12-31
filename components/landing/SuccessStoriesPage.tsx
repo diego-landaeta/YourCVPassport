@@ -97,7 +97,7 @@ const SuccessStoriesPage: React.FC = () => {
 
             if (error) throw error;
             setDbStories(data || []);
-        } catch (err) {// Si hay error, usar historias estáticas como fallback
+        } catch (err) {// Si hay error, la página sale sin historias
         } finally {
             setLoadingStories(false);
         }
@@ -130,10 +130,8 @@ const SuccessStoriesPage: React.FC = () => {
         } as SuccessStory));
     }, [dbStories]);
 
-    // Usar historias de DB si están disponibles, sino usar las estáticas
-    const allStories = useMemo(() => {
-        return convertedDbStories.length > 0 ? convertedDbStories : t.SUCCESS_STORIES;
-    }, [convertedDbStories, t.SUCCESS_STORIES]);
+    // Solo las aprobadas en la base. Sin ninguna, sus secciones no salen: nunca historias de ejemplo.
+    const allStories = convertedDbStories;
 
     const featuredStory = useMemo(() => allStories.find(s => s.featured) || allStories[0], [allStories]);
 
@@ -153,8 +151,8 @@ const SuccessStoriesPage: React.FC = () => {
         : 'Success Stories';
 
     const seoDescription = lang === 'es'
-        ? 'Lee historias reales de profesionales que consiguieron trabajo usando nuestras plantillas de CV. Transformaciones verificadas y resultados comprobados con YourCVPassport.'
-        : 'Read real stories of professionals who got jobs using our CV templates. Verified transformations and proven results with YourCVPassport.';
+        ? 'Experiencias de quienes usan YourCVPassport para crear su CV, completar su perfil profesional y buscar trabajo. Crea tu perfil gratis.'
+        : 'Experiences from people who use YourCVPassport to build their CV, complete their professional profile and look for work. Create yours for free.';
 
     return (
         <>
@@ -197,11 +195,6 @@ const SuccessStoriesPage: React.FC = () => {
                     <p className="mt-6 max-w-3xl mx-auto text-lg text-gray-600 dark:text-dark-text-secondary">
                         {pageData.subtitle}
                     </p>
-                    <div className="mt-10 grid grid-cols-1 sm:grid-cols-3 gap-8 max-w-4xl mx-auto">
-                        <div className="bg-cv-light-gray dark:bg-dark-bg-secondary p-6 rounded-lg"><p className="text-3xl font-bold text-cv-blue">{pageData.stats.hires}</p><p className="mt-1 font-semibold">{pageData.stats.hiresLabel}</p></div>
-                        <div className="bg-cv-light-gray dark:bg-dark-bg-secondary p-6 rounded-lg"><p className="text-3xl font-bold text-cv-blue">{pageData.stats.promotion}</p><p className="mt-1 font-semibold">{pageData.stats.promotionLabel}</p></div>
-                        <div className="bg-cv-light-gray dark:bg-dark-bg-secondary p-6 rounded-lg"><p className="text-3xl font-bold text-cv-blue">{pageData.stats.timeSaved}</p><p className="mt-1 font-semibold">{pageData.stats.timeSavedLabel}</p></div>
-                    </div>
                 </AnimatedWrapper>
             </section>
 
@@ -246,6 +239,7 @@ const SuccessStoriesPage: React.FC = () => {
             )}
 
             {/* Main Content: Filters & Grid */}
+            {allStories.length > 0 && (
             <section className="py-20 px-4">
                 <div className="max-w-7xl mx-auto">
                     <AnimatedWrapper>
@@ -271,6 +265,7 @@ const SuccessStoriesPage: React.FC = () => {
                     </AnimatedWrapper>
                 </div>
             </section>
+            )}
 
             {/* Share Your Story Form */}
             <section className="py-20 px-4">
