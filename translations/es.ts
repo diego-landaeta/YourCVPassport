@@ -95,7 +95,7 @@ export const translations = {
         home: { title: 'YourCVPassport - CV profesional verificado | Destaca y consigue empleo', description: 'Construye un CV profesional verificado en el que confían los reclutadores. Optimización con IA, compatibilidad ATS, visibilidad global. ¡Únete a más de 10,000 profesionales!' },
         productOverview: { title: 'Resumen del producto | YourCVPassport', description: 'Descubre todas las funciones de YourCVPassport: perfiles verificados, exportación ATS, dominios personalizados, analíticas e IA.' },
         stamps: { title: 'Sellos verificados | YourCVPassport', description: 'Obtén sellos de verificación para tu CV: identidad, educación, experiencia laboral y validación de habilidades. Destaca con credenciales de confianza.' },
-        ats: { title: 'Compatibilidad de exportación ATS | YourCVPassport', description: 'Exporta tu CV en formatos PDF y DOCX compatibles con ATS. Optimizado para el 98% de los sistemas de selección de Fortune 500.' },
+        ats: { title: 'Compatibilidad de exportación ATS | YourCVPassport', description: 'Exporta tu CV a PDF o DOCX en una sola columna de texto, un formato pensado para que lo lean los programas de selección (ATS) de las empresas.' },
         domain: { title: 'Dominio y URL personalizados | YourCVPassport', description: 'Obtén tu URL de CV personalizada como yourcvpassport.com/cv/tunombre. Marca profesional, fácil de compartir, enlaces memorables.' },
         analytics: { title: 'Analíticas de perfil | YourCVPassport', description: 'Analíticas avanzadas para tu CV: sigue las visitas al perfil, la ubicación de los visitantes, las fuentes de tráfico y las métricas de interacción.' },
         ai: { title: 'Asistente de IA para CV y cartas | YourCVPassport', description: 'Aprovecha el poder de la IA para mejorar tu resumen de perfil, escribir cartas de presentación convincentes y sugerir palabras clave impactantes.' },
@@ -142,7 +142,7 @@ export const translations = {
         subtitle: 'Desde asistencia con IA hasta reconocimiento global, te proporcionamos las herramientas que necesitas para triunfar.',
         items: [
             { icon: '<svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" /></svg>', title: 'Verificación de identidad', description: 'Genera confianza inmediata con los empleadores a través de sellos verificados de identidad, educación e historial laboral.' },
-            { icon: '<svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-8l-4-4m0 0L8 8m4-4v12" /></svg>', title: 'Compatibilidad de exportación ATS', description: 'Exporta tu perfil a formatos PDF o DOCX optimizados para pasar cualquier sistema de seguimiento de candidatos.' },
+            { icon: '<svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-8l-4-4m0 0L8 8m4-4v12" /></svg>', title: 'Compatibilidad de exportación ATS', description: 'Exporta tu perfil a PDF o DOCX, en formatos pensados para que los lean los programas de selección (ATS).' },
             { icon: '<svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z" /></svg>', title: 'Mejora de perfil con IA', description: 'Usa nuestro asistente de IA para refinar tu biografía, resaltar habilidades clave y crear cartas de presentación convincentes.' },
             { icon: '<svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11 3.055A9.001 9.001 0 1020.945 13H11V3.055z" /><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20.488 9H15V3.512A9.025 9.025 0 0120.488 9z" /></svg>', title: 'Analíticas de perfil profesional', description: 'Mira quién está viendo tu perfil, desde dónde y qué habilidades están captando más la atención.' },
             { icon: '<svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2h1a2 2 0 002-2v-1a2 2 0 012-2h1.945M7.884 5.337l.623.623M16.116 5.337l-.623.623M12 3v1m0 16v1m-6.663-1.477l.623-.623M18.116 15.89l-.623-.623" /></svg>', title: 'Visibilidad internacional', description: 'Nuestros estándares de verificación universales hacen que tu perfil sea reconocido y confiable a nivel mundial.' },
@@ -353,7 +353,7 @@ export const translations = {
             },
             ats: {
                 title: 'Compatibilidad de exportación ATS',
-                subFeatures: ['Formatos PDF y DOCX', 'Optimizado para el 98% de los sistemas', 'Diseños profesionales'],
+                subFeatures: ['Formatos PDF y DOCX', 'Una sola columna de texto', 'Diseños profesionales'],
                 description: 'Exporta tu perfil verificado a formatos compatibles con ATS. Asegúrate de que tu solicitud sea vista por ojos humanos, superando los filtros de selección automatizados con plantillas diseñadas profesionalmente y compatibles.'
             },
             domain: {
@@ -459,7 +459,7 @@ export const translations = {
     },
     atsPage: {
         title: 'Compatibilidad de exportación ATS: haz que tu CV supere a los robots',
-        subtitle: 'Asegúrate de que tu solicitud sea vista por ojos humanos. Exporta tu perfil verificado en formatos PDF y DOCX compatibles con ATS, optimizados para el 98% de los sistemas de selección.',
+        subtitle: 'Exporta tu perfil a PDF o DOCX en un formato pensado para que lo lean los programas de selección (ATS) antes de que tu CV llegue a una persona.',
         heroImageAlt: 'Plantillas optimizadas para ATS',
         cta: {
             export: 'Exporta tu CV compatible con ATS'
@@ -472,7 +472,7 @@ export const translations = {
         how: {
             title: 'Cómo funciona nuestra función de exportación',
             steps: [
-                { title: 'Estructura de datos limpia', description: 'Extraemos los datos de tu perfil verificado en un formato de texto limpio de una sola columna que cualquier ATS puede analizar sin problemas.' },
+                { title: 'Estructura de datos limpia', description: 'Extraemos los datos de tu perfil verificado en un formato de texto limpio de una sola columna, pensado para que lo lean los programas de selección (ATS).' },
                 { title: 'Optimización de palabras clave', description: 'Nuestro sistema se asegura de que tus habilidades y experiencias clave estén formateadas como texto legible por máquina, no como imágenes u objetos complejos.' },
                 { title: 'Formato estandarizado', description: 'Aplicamos un formato profesional y universalmente aceptado para encabezados, fechas y secciones para garantizar la máxima compatibilidad.' }
             ]
@@ -531,7 +531,7 @@ export const translations = {
         },
         statistics: {
             title: 'Por qué importa la optimización ATS',
-            subtitle: 'Supera los robots y llega a manos humanas. Nuestro formato optimizado para ATS aumenta dramáticamente tus posibilidades.',
+            subtitle: 'Exporta tu CV en un formato pensado para que los programas de selección (ATS) puedan leerlo.',
             stat1: {
                 value: '75%',
                 description: 'de los CVs nunca llegan a ojos humanos debido al rechazo de ATS'
@@ -890,19 +890,11 @@ export const translations = {
     successStoriesPage: {
         seo: {
             title: 'Casos de éxito',
-            description: 'Lee historias reales de profesionales que consiguieron trabajo usando nuestras plantillas de CV. Transformaciones verificadas y resultados comprobados con YourCVPassport.',
+            description: 'Experiencias de quienes usan YourCVPassport para crear su CV, completar su perfil profesional y buscar trabajo. Crea tu perfil gratis.',
         },
         whatUsersSay: 'Lo que dicen nuestros usuarios',
-        title: 'Casos de éxito: resultados reales de profesionales como tú',
-        subtitle: 'Descubre cómo los perfiles verificados, las herramientas de IA y una presencia profesional en línea han transformado carreras y acelerado el éxito.',
-        stats: {
-            hires: '5,000+ Contrataciones',
-            hiresLabel: 'desde nuestra plataforma',
-            promotion: '3x Aumento de Ascensos',
-            promotionLabel: 'en tasa de ascensos',
-            timeSaved: '50% de Tiempo Ahorrado',
-            timeSavedLabel: 'en tiempo de contratación para reclutadores'
-        },
+        title: 'Casos de éxito',
+        subtitle: 'Experiencias de quienes usan YourCVPassport para crear su CV y buscar trabajo.',
         filters: {
             industry: 'Filtrar por industria',
             goal: 'Filtrar por objetivo'
@@ -2618,10 +2610,6 @@ export const translations = {
     ] as Template[],
     STORY_INDUSTRIES: ['Todo', 'Tecnología', 'Marketing', 'Salud', 'Finanzas'],
     STORY_GOALS: ['Todo', 'Cambio de Carrera', 'Primer Empleo', 'Ascenso', 'Freelance'],
-    SUCCESS_STORIES: [
-        { id: 1, name: 'María Rodriguez', imageUrl: 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=400&h=400&fit=crop', role: 'Ingeniera de Software → Gerente de Producto', industry: 'Tecnología', goal: 'Cambio de Carrera', headline: 'De Programadora a Líder: Cómo un Perfil Verificado Abrió la Puerta a la Gestión', fullStory: 'María era una desarrolladora experta pero le costaba ser considerada para roles de gestión. Al verificar sus certificaciones en gestión de proyectos y usar el asistente de IA para reformular su experiencia, consiguió el trabajo de sus sueños como Gerente de Producto en una empresa tecnológica líder.', featured: true, videoUrl: '#', beforeImageUrl: 'https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=800&h=600&fit=crop', afterImageUrl: 'https://images.unsplash.com/photo-1600880292203-757bb62b4baf?w=800&h=600&fit=crop'},
-        { id: 2, name: 'David Chen', imageUrl: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&h=400&fit=crop', role: 'Diseñador Gráfico Freelance', industry: 'Creativo', goal: 'Freelance', headline: 'Dupliqué mi Base de Clientes en Tres Meses', fullStory: 'David usó su portafolio verificado en YourCVPassport con un dominio personalizado para generar confianza con clientes internacionales. La presentación profesional y las habilidades verificadas le ayudaron a destacar en las plataformas de freelance.', videoUrl: '#'},
-    ],
     SYSTEM_STATUS_ITEMS: [
         { name: 'Sitio web principal y API', status: 'Operacional' },
         { name: 'Editor de perfil', status: 'Operacional' },
